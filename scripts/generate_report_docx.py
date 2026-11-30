@@ -463,8 +463,8 @@ def build_report() -> Path:
     )
 
     add_cover_line("Disusun Oleh:", size=12, bold=True, space_before=24, space_after=6)
-    add_cover_line("[Nama Lengkap Mahasiswa]", size=12, bold=True, space_after=2)
-    add_cover_line("NIM: [Isi NIM Mahasiswa]", size=12, bold=False, space_after=28)
+    add_cover_line("Abdillah Oktaviandra", size=12, bold=True, space_after=2)
+    add_cover_line("NIM: 2401010008", size=12, bold=False, space_after=28)
 
     add_cover_line("Dosen Pengampu:", size=12, bold=True, space_before=12, space_after=4)
     add_cover_line("Raden Deden Ahmad Hidayat, M.Kom.", size=12, bold=False, space_after=48)
@@ -497,7 +497,8 @@ def build_report() -> Path:
             ["Semester / Tahun Akademik", "V (Lima) / Ganjil 2026–2027"],
             ["Jenis Tugas", "Ujian Tengah Semester (UTS) — Take Home via SIAKAD / LMS"],
             ["Dosen Pengampu", "Raden Deden Ahmad Hidayat, M.Kom."],
-            ["Nama Mahasiswa / NIM", "[Nama Lengkap Mahasiswa] / [Isi NIM Mahasiswa]"],
+            ["Nama Mahasiswa / NIM", "Abdillah Oktaviandra / 2401010008"],
+            ["Repositori GitHub", "https://github.com/oktaviano1/opendota-hero-analytics"],
             ["Industri & Objek Penelitian", "Industri Gim Daring (Online Gaming Industry) — Dota 2"],
             ["Sumber Data (Non-OLTP)", "OpenDota Public API (/api/heroStats, /api/constants/patch, /api/metadata)"],
             ["Identitas Khusus Penelitian", "Analisis hubungan popularitas dan efektivitas hero serta pembentukan data historis melalui pengumpulan snapshot berkala"],
@@ -530,7 +531,7 @@ def build_report() -> Path:
     p_sign.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     p_sign.paragraph_format.first_line_indent = Cm(0)
     p_sign.paragraph_format.space_before = Pt(18)
-    r_sign = p_sign.add_run("Bandung, 30 November 2026\n\n\nPenulis")
+    r_sign = p_sign.add_run("Bandung, 30 November 2026\n\n\nAbdillah Oktaviandra\nNIM: 2401010008")
     _set_run_font(r_sign, size_pt=12)
 
     # Daftar Isi (Dynamic Word TOC Field)
@@ -806,22 +807,22 @@ def build_report() -> Path:
 
     b.add_h2("4.7 Implementasi GitHub Repository")
     b.add_body(
-        "Repositori kendali versi lokal telah diinisialisasi menggunakan Git pada cabang utama main (git init -b main) lengkap dengan berkas .gitignore yang mengecualikan berkas sementara (__pycache__, .pytest_cache, .env) sekaligus mempertahankan seluruh kode, dataset, skema SQL, database, visualisasi, dan dokumentasi untuk keperluan reproduktibilitas penilaian UTS. Commit perdana (hash 28b237b) telah tercatat bersih. Pengunggahan (git push) ke repositori remote GitHub sengaja disiapkan melalui panduan tiga perintah agar pemilik akun dapat menentukan sendiri pengaturan privasi repositori (Public atau Private) tanpa menuliskan kredensial atau token secara terbuka."
+        "Repositori kendali versi telah diinisialisasi menggunakan Git pada cabang utama main dan dipublikasikan ke GitHub pada alamat https://github.com/oktaviano1/opendota-hero-analytics lengkap dengan berkas .gitignore yang mengecualikan berkas sementara (__pycache__, .pytest_cache, .env) sekaligus mempertahankan seluruh kode, dataset, skema SQL, database, visualisasi, laporan, dan dokumentasi untuk keperluan reproduktibilitas penilaian UTS. Seluruh riwayat commit tercatat rapi termasuk kontribusi otomatis github-actions[bot] (commit 3719092)."
     )
 
     b.add_h2("4.8 Implementasi GitHub Actions")
     b.add_body(
-        "Berkas workflow .github/workflows/etl.yml telah diimplementasikan dengan sembilan langkah terurut: checkout repositori, penyiapan Python 3.12 dengan cache pip, instalasi requirements.txt, eksekusi pipeline ETL dengan dukungan rahasia opsional secrets.OPENDOTA_API_KEY, verifikasi pytest, pencetakan ringkasan jumlah baris tabel warehouse, unggah artefak, auto-commit snapshot harian, serta diagnostik kegagalan apabila salah satu langkah gagal."
+        "Berkas workflow .github/workflows/etl.yml telah diimplementasikan dan dieksekusi langsung pada runner Ubuntu di cloud GitHub dengan sembilan langkah terurut: checkout repositori, penyiapan Python 3.12 dengan cache pip, instalasi requirements.txt, eksekusi live pipeline ETL (python -m src.main), verifikasi 10/10 pengujian otomatis (python -m pytest -v tests/test_pipeline.py), pencetakan ringkasan jumlah baris tabel warehouse, pengunggahan artefak (opendota-etl-snapshot-2 berukuran 1,97 MB), auto-commit pembaruan snapshot ke cabang main, serta diagnostik kegagalan apabila terjadi error."
     )
 
     b.add_h2("4.9 Pengujian Sistem")
     b.add_body(
-        "Pengujian dilakukan secara berlapis mencakup eksekusi live end-to-end (python -m src.main), pengujian re-run idempoten (python -m src.main --cached-raw), validasi struktur YAML, serta 10 kasus uji otomatis menggunakan pytest pada tests/test_pipeline.py. Selama implementasi ditemukan dan diperbaiki tiga temuan nyata: (1) penghapusan ketergantungan opsional scipy pada korelasi Spearman dengan menerapkan korelasi Pearson atas peringkat yang ekuivalen secara matematis; (2) penyesuaian bobot font dan posisi label pada visualisasi agar bebas peringatan dan tumpang tindih; serta (3) terverifikasinya mekanisme retry exponential backoff secara nyata saat jaringan sempat mengalami connection reset."
+        "Pengujian dilakukan secara berlapis mencakup eksekusi live lokal (python -m src.main), pengujian re-run idempoten (python -m src.main --cached-raw), 10 kasus uji otomatis pytest pada tests/test_pipeline.py, serta eksekusi langsung pada cloud runner GitHub Actions. Selama implementasi dan pengujian cloud ditemukan dan diperbaiki empat temuan nyata: (1) penghapusan ketergantungan opsional scipy pada korelasi Spearman melalui korelasi Pearson atas peringkat; (2) penyempurnaan bobot font dan posisi label grafik agar bebas peringatan dan tumpang tindih; (3) verifikasi mekanisme retry exponential backoff saat jaringan sempat mengalami connection reset; serta (4) pada GitHub Actions Run #1 (#46367926387) terdeteksi ModuleNotFoundError: No module named 'src' saat menjalankan perintah pytest langsung di Ubuntu, yang segera diperbaiki melalui penambahan pytest.ini (pythonpath = .) dan pemanggilan python -m pytest pada commit 2a8bf35 hingga GitHub Actions Run #2 (#46368166385) lulus 100% berstatus Success dalam 40 detik."
     )
 
     b.add_h2("4.10 Dokumentasi Screenshot")
     b.add_body(
-        "Sebanyak 13 tangkapan layar autentik telah didokumentasikan pada direktori documentation/screenshots/ dan diindeks pada documentation/DAFTAR_SCREENSHOT.md. Gambar 3 dan Gambar 4 menampilkan contoh bukti dokumentasi resmi OpenDota API serta inspeksi langsung basis data SQLite warehouse.db, sementara tangkapan layar pelengkap lainnya disajikan pada bagian Lampiran."
+        "Sebanyak 14 tangkapan layar autentik (termasuk dokumentasi resmi OpenDota API, halaman publik repositori GitHub, dan keberhasilan GitHub Actions Run #2) telah didokumentasikan pada direktori documentation/screenshots/ dan diindeks pada documentation/DAFTAR_SCREENSHOT.md. Gambar 3 dan Gambar 4 menampilkan contoh bukti dokumentasi resmi OpenDota API serta inspeksi langsung basis data SQLite warehouse.db, sementara tangkapan layar pelengkap lainnya disajikan pada bagian Lampiran."
     )
     b.add_figure(
         SHOTS_DIR / "01_dokumentasi_opendota_api.png",
@@ -888,16 +889,16 @@ def build_report() -> Path:
             ["TC-05", "Idempotensi Re-run ETL", "Baris fakta tetap 127 & 889 pada re-run; 0 duplikasi", "BERHASIL"],
             ["TC-06", "Visualisasi PNG 300 DPI", "6 grafik tajam terbentuk dan terverifikasi visual", "BERHASIL"],
             ["TC-07", "Validasi YAML Workflow & Simulasi Lokal", "PyYAML & pytest valid; cron 01:00 UTC (08:00 WIB) aktif", "BERHASIL"],
-            ["TC-08", "Runner Cloud GitHub Actions", "Menunggu push remote & pilihan privasi repositori pengguna", "TERTUNDA"],
+            ["TC-08", "Runner Cloud GitHub Actions", "Run #2 (#46368166385) Success dalam 40s; 10/10 pytest, artefak 1,97 MB & auto-commit 3719092", "BERHASIL"],
         ],
-        source="documentation/PENGUJIAN.md & hasil eksekusi pytest (30 November 2026)",
+        source="documentation/PENGUJIAN.md, pytest & GitHub Actions Run #46368166385 (30 November 2026)",
         col_widths_cm=[1.4, 4.4, 5.8, 2.4],
         font_size=9.0,
     )
 
     b.add_h2("5.5 Hasil Otomatisasi")
     b.add_body(
-        "Secara arsitektural dan sintaktis, workflow .github/workflows/etl.yml telah terverifikasi valid melalui pustaka PyYAML dan seluruh langkah perintah di dalamnya (eksekusi src.main, pytest, serta pemeriksaan jumlah baris SQLite) telah lulus uji pada lingkungan lokal. Secara transparan perlu dilaporkan bahwa eksekusi langsung pada tab Actions di cloud GitHub belum dijalankan karena repositori remote GitHub belum dibuat sebelum pemilik akun menentukan pengaturan privasinya (Public atau Private). Begitu repositori diunggah menggunakan perintah pada README.md, workflow dapat langsung dipicu manual melalui tombol Run workflow maupun berjalan otomatis setiap pukul 08:00 WIB."
+        "Otomatisasi melalui GitHub Actions pada https://github.com/oktaviano1/opendota-hero-analytics/actions telah terverifikasi berhasil berjalan secara penuh di runner cloud Ubuntu. Setelah perbaikan konfigurasi pythonpath melalui pytest.ini dan perintah python -m pytest pada commit 2a8bf35 (pasca temuan impor modul di Run #1), eksekusi manual workflow_dispatch Run #2 (ID #46368166385) berhasil menuntaskan seluruh 9 langkah dalam total durasi 40 detik (durasi job 35 detik): ekstraksi live OpenDota API, cleaning, 18/18 validasi, loading SQLite Data Warehouse, 10/10 pengujian pytest, unggah artefak opendota-etl-snapshot-2 (1,97 MB), hingga auto-commit pembaruan snapshot (3719092) oleh github-actions[bot]. Selain pemicu manual tersebut, jadwal cron harian '0 1 * * *' UTC (08:00 WIB) telah aktif untuk mengakumulasi snapshot berkala setiap pagi."
     )
 
     b.add_h2("5.6 Hasil Analisis Hero")
@@ -1025,10 +1026,10 @@ def build_report() -> Path:
     b.add_numbered_item(2, "Data Warehouse SQLite (database/warehouse.db) berarsitektur Star Schema (DIM_HERO, DIM_TIME, DIM_PATCH, FACT_HERO_PERFORMANCE, FACT_HERO_DAILY_TREND, dan ETL_EXECUTION_LOG) berhasil diimplementasikan dan dimuat secara idempoten dengan 0 pelanggaran foreign key serta 100% kelulusan pada 18 validasi data dan 10 pengujian otomatis pytest.")
     b.add_numbered_item(3, "Proses data cleaning nyata berhasil menangani 82 nilai kosong pada kolom turn_rate tanpa menghapus baris hero, menormalisasi atribut/peran 127 hero, serta mendokumentasikan keterbatasan data bracket Immortal (8_pick = 0).")
     b.add_numbered_item(4, "Analisis empiris pada Patch 7.42 (35.079.642 pick publik) membuktikan korelasi lemah antara popularitas dan efektivitas (Pearson r = 0,3079; Spearman rho = 0,3523). Pudge adalah hero terpopuler (Pick Rate 27,05%) namun kurang efektif (Win Rate 49,02% — Popular Underperformer), Abaddon mencatat Win Rate tertinggi (54,77% — Meta Dominant), Meepo menjadi Hidden Gem utama (54,19% pada Pick Rate 2,64%), dan peran Support memimpin rata-rata Win Rate (50,13%).")
-    b.add_numbered_item(5, "Workflow GitHub Actions (.github/workflows/etl.yml) dengan jadwal harian 01:00 UTC (08:00 WIB) dan workflow_dispatch telah tervalidasi secara struktur YAML dan siap diaktifkan di cloud GitHub segera setelah repositori diunggah.")
+    b.add_numbered_item(5, "Workflow GitHub Actions (.github/workflows/etl.yml) dengan jadwal harian 01:00 UTC (08:00 WIB) dan workflow_dispatch telah dipublikasikan pada https://github.com/oktaviano1/opendota-hero-analytics dan terbukti berhasil berjalan penuh pada Run #2 (#46368166385) dalam 40 detik beserta unggahan artefak 1,97 MB dan auto-commit snapshot.")
 
     b.add_h2("6.2 Saran")
-    b.add_numbered_item(1, "Pengguna disarankan segera melakukan push repositori lokal ke akun GitHub (Public/Private) dan menjalankan workflow_dispatch perdana agar akumulasi snapshot historis lintas-hari dan lintas-patch pada FACT_HERO_PERFORMANCE mulai berjalan rutin setiap pagi pukul 08:00 WIB.")
+    b.add_numbered_item(1, "Membiarkan jadwal harian GitHub Actions (01:00 UTC / 08:00 WIB) tetap aktif selama minimal 30 hari hingga melintasi pergantian patch baru (misalnya Patch 7.42 ke 7.43) agar arsip snapshot historis pada FACT_HERO_PERFORMANCE semakin kaya untuk analisis tren lintas-patch.")
     b.add_numbered_item(2, "Setelah terkumpul minimal 30 hari snapshot atau melewati pergantian patch baru (misalnya Patch 7.42 ke 7.43), analisis dapat dikembangkan lebih lanjut menggunakan uji statistik perubahan delta Win Rate dan Pick Rate lintas-patch.")
     b.add_numbered_item(3, "Pengembangan lanjutan dapat menambahkan dasbor interaktif (misalnya Streamlit atau Metabase) yang terhubung langsung ke view VW_HERO_PERFORMANCE_LATEST serta mengintegrasikan analisis sinergi/counter-pick dari endpoint /heroes/{hero_id}/matchups.")
 
@@ -1106,13 +1107,19 @@ def build_report() -> Path:
     )
     b.add_figure(
         SHOTS_DIR / "10_repository_git_dan_status.png",
-        "Status Repositori Git Lokal dan Riwayat Commit Siap Push ke GitHub",
-        "Output git branch, git status, dan git log (30 November 2026)",
+        "Tampilan Langsung Repositori Publik GitHub (https://github.com/oktaviano1/opendota-hero-analytics)",
+        "https://github.com/oktaviano1/opendota-hero-analytics (diambil langsung 30 November 2026)",
+        width_cm=13.5,
+    )
+    b.add_figure(
+        SHOTS_DIR / "14_github_actions_run_berhasil.png",
+        "Bukti Keberhasilan Eksekusi GitHub Actions Run #2 (#46368166385 — Status Success, 40s, Artefak 1,97 MB)",
+        "https://github.com/oktaviano1/opendota-hero-analytics/actions/runs/46368166385 (30 November 2026)",
         width_cm=13.5,
     )
     b.add_figure(
         SHOTS_DIR / "12_hasil_pengujian_pytest_dan_idempotensi.png",
-        "Hasil Pengujian Otomatis pytest (10/10 Lulus) dan Status Verifikasi Actions",
+        "Hasil Pengujian Otomatis pytest (10/10 Lulus) dan Uji Idempotensi Lokal",
         "Output pytest -v tests/test_pipeline.py (30 November 2026)",
         width_cm=13.5,
     )
@@ -1137,7 +1144,7 @@ def build_report() -> Path:
     )
     b.add_code_block(schema_snippet, caption="Cuplikan DDL data/warehouse/schema.sql (DIM_HERO, DIM_TIME, DIM_PATCH):")
     b.add_body(
-        "Link Repositori GitHub: [Isi URL setelah push ke akun GitHub Anda, mis. https://github.com/oktaviano1/opendota-hero-analytics]. Perintah unggah siap pakai dari direktori proyek: git remote add origin <URL_REPO_GITHUB> dilanjutkan git push -u origin main.",
+        "Link Repositori GitHub: https://github.com/oktaviano1/opendota-hero-analytics (Tab Actions: https://github.com/oktaviano1/opendota-hero-analytics/actions). Repositori publik ini memuat seluruh source code Python ETL, dataset mentah dan hasil cleaning, database SQLite warehouse.db, workflow .github/workflows/etl.yml, 6 grafik visualisasi PNG, 13 screenshot bukti, serta dokumentasi teknis lengkap.",
         indent=False,
     )
 

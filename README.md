@@ -1,6 +1,11 @@
 # Analisis Kinerja Hero dan Dinamika Meta pada Industri Gim Daring (Studi Kasus: OpenDota Public API)
 
-Proyek Ujian Tengah Semester (UTS) Mata Kuliah **Penambangan dan Pengolahan Data** — Semester V, Tahun Akademik 2026–2027, **Politeknik Mardira Indonesia** (Dosen Pengampu: Raden Deden Ahmad Hidayat, M.Kom.).
+Proyek Ujian Tengah Semester (UTS) Mata Kuliah **Penambangan dan Pengolahan Data** — Semester V, Tahun Akademik 2026–2027, **Politeknik Mardira Indonesia**.
+
+- **Mahasiswa:** Abdillah Oktaviandra (NIM: `2401010008`)
+- **Dosen Pengampu:** Raden Deden Ahmad Hidayat, M.Kom.
+- **Repositori GitHub:** https://github.com/oktaviano1/opendota-hero-analytics
+- **GitHub Actions:** https://github.com/oktaviano1/opendota-hero-analytics/actions
 
 ---
 

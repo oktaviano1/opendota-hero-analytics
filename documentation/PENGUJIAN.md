@@ -17,7 +17,7 @@
 | TC-05 | Idempotensi & Anti-Duplikasi Re-run ETL | Memastikan eksekusi ulang pipeline pada tanggal yang sama tidak menambah baris ganda pada tabel fakta. | Menjalankan `python -m src.main --cached-raw` dan `test_warehouse_idempotent_reload_no_duplicates`. | Jumlah baris `DIM_HERO` tetap 127, `FACT_HERO_PERFORMANCE` tetap 127, `FACT_HERO_DAILY_TREND` tetap 889; hanya `ETL_EXECUTION_LOG` yang bertambah 1 baris audit. | **BERHASIL** | `outputs/logs/etl_pipeline.log`, Screenshot #02, #07, #12 |
 | TC-06 | Perhitungan KPI & Visualisasi PNG 300 DPI | Memastikan seluruh 6 grafik analitik terbentuk tajam, akurat, dan bebas tumpang tindih teks. | Menjalankan `src/analysis.py` dan `src/visualization.py`, lalu memeriksa visual secara langsung. | 6 file PNG 300 DPI terbentuk (`>150 KB`/file), lulus `test_visualizations_exist`, seluruh label & legenda terbaca jelas. | **BERHASIL** | `outputs/visualizations/*.png`, Screenshot #09 |
 | TC-07 | Validasi Workflow YAML & Simulasi Lokal | Memastikan sintaks `.github/workflows/etl.yml` valid serta memiliki jadwal `cron` dan `workflow_dispatch`. | Menjalankan `test_github_actions_workflow_yaml_valid` via PyYAML dan menjalankan langkah pipeline secara lokal. | Struktur YAML valid, pemicu `schedule` (`0 1 * * *` UTC = 08:00 WIB) dan `workflow_dispatch` terkonfirmasi; simulasi lokal lulus `exit code 0`. | **BERHASIL** | `.github/workflows/etl.yml`, Screenshot #11 & #12 |
-| TC-08 | Eksekusi Cloud GitHub Actions | Memverifikasi eksekusi workflow di runner cloud GitHub. | Memeriksa ketersediaan `gh` CLI dan remote repository. | `gh` CLI belum terpasang dan remote repository GitHub belum dibuat demi menghormati pilihan privasi (*Public/Private*) pemilik akun. Repo Git lokal siap *push*. | **TERTUNDA (BUTUH PUSH MANUAL)** | `git status`, Screenshot #10 & #12 |
+| TC-08 | Eksekusi Cloud GitHub Actions | Memverifikasi eksekusi penuh workflow `.github/workflows/etl.yml` di runner Ubuntu cloud GitHub. | Push repositori ke `https://github.com/oktaviano1/opendota-hero-analytics` lalu memicu `workflow_dispatch` dan memeriksa seluruh langkah & artefak. | Run #2 (`#46368166385`) **Success** dalam `40s` (job `35s`): live ETL, `10/10 pytest`, artefak `opendota-etl-snapshot-2` (`1,97 MB`), dan auto-commit `3719092` oleh `github-actions[bot]`. | **BERHASIL** | `https://github.com/oktaviano1/opendota-hero-analytics/actions/runs/46368166385`, Screenshot #10 & #14 |
 
 ---
 
@@ -33,6 +33,10 @@
    - *Verifikasi:* Regenerasi 6 grafik selesai tanpa peringatan dan lulus inspeksi visual.
 3. **Verifikasi Nyata Mekanisme *Retry Exponential Backoff*:**
    - *Temuan:* Saat jaringan hotspot seluler sempat terputus (*connection reset* 10054), modul `src/extract.py` terbukti otomatis melakukan 3 kali percobaan ulang dengan jeda eksponensial (2s → 4s → 8s) dan mencatat error terstruktur di `etl_pipeline.log`. Setelah koneksi pulih, eksekusi berjalan sukses dalam 8,10 detik.
+4. **Kegagalan Impor `src` pada GitHub Actions Run #1 (`#46367926387`):**
+   - *Temuan:* Saat menjalankan `pytest -v tests/test_pipeline.py` secara langsung di runner Ubuntu GitHub Actions, `pytest` melaporkan `ModuleNotFoundError: No module named 'src'` karena direktori kerja root belum masuk ke `sys.path`.
+   - *Perbaikan:* Menambahkan berkas `pytest.ini` (`pythonpath = .`) dan memperbarui workflow menjadi `python -m pytest -v tests/test_pipeline.py` pada commit `2a8bf35`.
+   - *Verifikasi:* Eksekusi ulang GitHub Actions Run #2 (`#46368166385`) berhasil penuh (**Success**) di seluruh langkah dalam `40s`.
 
 ---
 
@@ -49,9 +53,9 @@
 - [x] Relasi *foreign key* terverifikasi (`PRAGMA foreign_key_check` = 0 pelanggaran).
 - [x] ETL berjalan tanpa error dan lulus pengujian *idempotent re-run*.
 - [x] 6 visualisasi PNG 300 DPI berhasil dibuat dan diverifikasi secara visual.
-- [x] Repositori Git lokal telah diinisialisasi dan di-commit rapi pada branch `main` (siap *push* ke GitHub).
+- [x] Repositori GitHub publik aktif di `https://github.com/oktaviano1/opendota-hero-analytics`.
 - [x] Workflow `.github/workflows/etl.yml` lulus validasi YAML.
-- [ ] Eksekusi cloud GitHub Actions pada tab Actions (*menunggu pengguna melakukan push ke repositori GitHub pilihan Public/Private*).
-- [x] 13 screenshot bukti autentik tersimpan di `documentation/screenshots/` beserta `DAFTAR_SCREENSHOT.md`.
-- [x] Laporan akademik `laporan_uts.docx` dan `laporan_uts.pdf` beserta seluruh gambar, tabel, dan daftar pustaka APA 7 tersedia.
+- [x] Eksekusi cloud GitHub Actions berhasil penuh pada Run #2 (`#46368166385`, `40s`, artefak `1,97 MB`, auto-commit `3719092`).
+- [x] 14 screenshot bukti autentik tersimpan di `documentation/screenshots/` beserta `DAFTAR_SCREENSHOT.md`.
+- [x] Laporan akademik `laporan_uts.docx` dan `laporan_uts.pdf` atas nama **Abdillah Oktaviandra (NIM 2401010008)** beserta seluruh gambar, tabel, dan daftar pustaka APA 7 tersedia.
 - [x] `README.md` dan `FINAL_DELIVERY.md` lengkap dan akurat.

@@ -397,7 +397,7 @@ def main() -> None:
         <tr><th>Aspek Otomatisasi</th><th>Status</th><th>Keterangan Aktual</th></tr>
         <tr><td>Sintaks & Struktur `.github/workflows/etl.yml`</td><td class="ok">TERVERIFIKASI LULUS</td><td>Lulus uji `test_github_actions_workflow_yaml_valid` via PyYAML</td></tr>
         <tr><td>Simulasi Lokal Seluruh Langkah Workflow (`src.main` + `pytest`)</td><td class="ok">TERVERIFIKASI LULUS</td><td>Exit code 0; 18/18 validasi data & 10/10 pytest lulus</td></tr>
-        <tr><td>Eksekusi Runner Cloud di Tab GitHub Actions</td><td class="warn">MENUNGGU PUSH REMOTE</td><td>Belum dijalankan di cloud GitHub karena repo remote menunggu konfirmasi privasi & push pemilik akun (tidak ada klaim palsu)</td></tr>
+        <tr><td>Eksekusi Runner Cloud di Tab GitHub Actions</td><td class="ok">TERVERIFIKASI SUCCESS</td><td>Run #2 (#46368166385) di github.com/oktaviano1/opendota-hero-analytics lulus penuh (40s, artefak 1,97 MB, auto-commit 3719092)</td></tr>
       </table>
     </div>
     """

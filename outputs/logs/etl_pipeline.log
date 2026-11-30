@@ -178,3 +178,19 @@ ModuleNotFoundError: No module named 'scipy'
 2026-11-30 13:27:23 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 1}
 2026-11-30 13:27:23 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-2\test_warehouse_idempotent_relo0\test_warehouse.db) ===
 2026-11-30 13:27:23 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
+2026-11-30 13:47:32 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:47:32 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:47:32 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:47:32 | ERROR    | opendota_etl | Validasi GAGAL (3 kegagalan): ['win_le_pick: invalid_rows=1', 'loss_equals_pick_minus_win: mismatches=1', 'win_rate_formula_accuracy: max_abs_diff=51.898716']
+2026-11-30 13:47:32 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-3\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:47:32 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 1}
+2026-11-30 13:47:32 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-3\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:47:32 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
+2026-11-30 13:48:01 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:48:01 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:48:01 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:48:01 | ERROR    | opendota_etl | Validasi GAGAL (3 kegagalan): ['win_le_pick: invalid_rows=1', 'loss_equals_pick_minus_win: mismatches=1', 'win_rate_formula_accuracy: max_abs_diff=51.898716']
+2026-11-30 13:48:01 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-4\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:48:01 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 1}
+2026-11-30 13:48:01 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-4\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:48:01 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
