@@ -1,0 +1,164 @@
+2026-11-30 13:02:41 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:02:41 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:02:41 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:02:41 | INFO     | opendota_etl | === MULAI EKSTRAKSI OPENDOTA PUBLIC API (2026-11-30T06:02:41Z) ===
+2026-11-30 13:02:41 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:02:41 | WARNING  | opendota_etl | Percobaan 1 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 2.0 detik.
+2026-11-30 13:02:43 | INFO     | opendota_etl | Request [2/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:02:44 | WARNING  | opendota_etl | Percobaan 2 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 4.0 detik.
+2026-11-30 13:02:48 | INFO     | opendota_etl | Request [3/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:02:48 | WARNING  | opendota_etl | Percobaan 3 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 8.0 detik.
+2026-11-30 13:02:48 | ERROR    | opendota_etl | Pipeline ETL gagal dengan error: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 117, in main
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 38, in run_pipeline
+    ext = extract_all(use_cached_raw=use_cached_raw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 189, in extract_all
+    heroes_payload, heroes_rate = client.get_json(ENDPOINTS["hero_stats"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 137, in get_json
+    raise OpenDotaAPIError(
+src.extract.OpenDotaAPIError: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-11-30 13:05:31 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:05:31 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:05:31 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:05:31 | INFO     | opendota_etl | === MULAI EKSTRAKSI OPENDOTA PUBLIC API (2026-11-30T06:05:31Z) ===
+2026-11-30 13:05:31 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:05:31 | WARNING  | opendota_etl | Percobaan 1 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 2.0 detik.
+2026-11-30 13:05:33 | INFO     | opendota_etl | Request [2/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:05:34 | WARNING  | opendota_etl | Percobaan 2 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 4.0 detik.
+2026-11-30 13:05:38 | INFO     | opendota_etl | Request [3/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:05:38 | WARNING  | opendota_etl | Percobaan 3 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 8.0 detik.
+2026-11-30 13:05:38 | ERROR    | opendota_etl | Pipeline ETL gagal dengan error: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 117, in main
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 38, in run_pipeline
+    ext = extract_all(use_cached_raw=use_cached_raw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 189, in extract_all
+    heroes_payload, heroes_rate = client.get_json(ENDPOINTS["hero_stats"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 137, in get_json
+    raise OpenDotaAPIError(
+src.extract.OpenDotaAPIError: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-11-30 13:06:23 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:06:23 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:06:23 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:06:23 | INFO     | opendota_etl | === MULAI EKSTRAKSI OPENDOTA PUBLIC API (2026-11-30T06:06:23Z) ===
+2026-11-30 13:06:23 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:06:24 | WARNING  | opendota_etl | Percobaan 1 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 2.0 detik.
+2026-11-30 13:06:26 | INFO     | opendota_etl | Request [2/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:06:26 | WARNING  | opendota_etl | Percobaan 2 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 4.0 detik.
+2026-11-30 13:06:30 | INFO     | opendota_etl | Request [3/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:06:30 | WARNING  | opendota_etl | Percobaan 3 gagal (('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))). Retry dalam 8.0 detik.
+2026-11-30 13:06:30 | ERROR    | opendota_etl | Pipeline ETL gagal dengan error: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+Traceback (most recent call last):
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 117, in main
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 38, in run_pipeline
+    ext = extract_all(use_cached_raw=use_cached_raw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 189, in extract_all
+    heroes_payload, heroes_rate = client.get_json(ENDPOINTS["hero_stats"])
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\extract.py", line 137, in get_json
+    raise OpenDotaAPIError(
+src.extract.OpenDotaAPIError: Gagal mengambil data dari https://api.opendota.com/api/heroStats setelah 3 percobaan: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-11-30 13:08:23 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:08:23 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:08:23 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:08:23 | INFO     | opendota_etl | === MULAI EKSTRAKSI OPENDOTA PUBLIC API (2026-11-30T06:08:23Z) ===
+2026-11-30 13:08:23 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:08:24 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=59, day=2988
+2026-11-30 13:08:26 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/constants/patch
+2026-11-30 13:08:26 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=58, day=2987
+2026-11-30 13:08:27 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/metadata
+2026-11-30 13:08:27 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=N/A, day=N/A
+2026-11-30 13:08:27 | INFO     | opendota_etl | Ekstraksi selesai: 127 hero, 62 patch tersimpan di data/raw/ dan heroes_raw_20261130.json
+2026-11-30 13:08:27 | INFO     | opendota_etl | === MULAI DATA CLEANING & TRANSFORMASI (127 hero) ===
+2026-11-30 13:08:28 | INFO     | opendota_etl | Transformasi selesai | heroes=127, snapshots=127, patches=62, daily_trend=889
+2026-11-30 13:08:28 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:08:28 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:08:28 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\database\warehouse.db) ===
+2026-11-30 13:08:28 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 1}
+2026-11-30 13:08:28 | INFO     | opendota_etl | === MULAI ANALISIS DATA WAREHOUSE ===
+2026-11-30 13:08:28 | ERROR    | opendota_etl | Pipeline ETL gagal dengan error: No module named 'scipy'
+Traceback (most recent call last):
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 117, in main
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\main.py", line 61, in run_pipeline
+    analysis_summary = None if skip_analysis else run_analysis()
+                                                  ^^^^^^^^^^^^^^
+  File "C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\src\analysis.py", line 188, in run_analysis
+    spearman_rho = float(df["pick_rate"].corr(df["win_rate"], method="spearman"))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\series.py", line 3101, in corr
+    result = nanops.nancorr(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\nanops.py", line 91, in _f
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\nanops.py", line 2025, in nancorr
+    f = get_corr_func(method)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abdil\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\nanops.py", line 2040, in get_corr_func
+    from scipy.stats import spearmanr
+ModuleNotFoundError: No module named 'scipy'
+2026-11-30 13:08:49 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:08:49 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:08:49 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:08:49 | INFO     | opendota_etl | === MULAI EKSTRAKSI OPENDOTA PUBLIC API (2026-11-30T06:08:49Z) ===
+2026-11-30 13:08:49 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/heroStats
+2026-11-30 13:08:50 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=57, day=2986
+2026-11-30 13:08:51 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/constants/patch
+2026-11-30 13:08:52 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=56, day=2985
+2026-11-30 13:08:53 | INFO     | opendota_etl | Request [1/3] GET https://api.opendota.com/api/metadata
+2026-11-30 13:08:53 | INFO     | opendota_etl | Response 200 | RateLimit remaining: minute=N/A, day=N/A
+2026-11-30 13:08:53 | INFO     | opendota_etl | Ekstraksi selesai: 127 hero, 62 patch tersimpan di data/raw/ dan heroes_raw_20261130.json
+2026-11-30 13:08:53 | INFO     | opendota_etl | === MULAI DATA CLEANING & TRANSFORMASI (127 hero) ===
+2026-11-30 13:08:53 | INFO     | opendota_etl | Transformasi selesai | heroes=127, snapshots=127, patches=62, daily_trend=889
+2026-11-30 13:08:53 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:08:53 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:08:53 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\database\warehouse.db) ===
+2026-11-30 13:08:54 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
+2026-11-30 13:08:54 | INFO     | opendota_etl | === MULAI ANALISIS DATA WAREHOUSE ===
+2026-11-30 13:08:54 | INFO     | opendota_etl | Analisis selesai | heroes=127, pearson_r=0.3079, most_pop=Pudge, top_wr=Abaddon
+2026-11-30 13:08:54 | INFO     | opendota_etl | === MULAI PEMBUATAN VISUALISASI PNG ===
+2026-11-30 13:08:57 | INFO     | opendota_etl | Visualisasi selesai: 6 grafik PNG tersimpan di C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\outputs\visualizations
+2026-11-30 13:08:57 | INFO     | opendota_etl | PIPELINE SELESAI SUKSES dalam 8.10 detik | {'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
+2026-11-30 13:09:00 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:09:00 | INFO     | opendota_etl | MULAI PIPELINE ETL OPENDOTA HERO ANALYTICS
+2026-11-30 13:09:00 | INFO     | opendota_etl | ==============================================================
+2026-11-30 13:09:00 | INFO     | opendota_etl | Mode offline/cached aktif: membaca data mentah dari C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\data\raw\heroes_raw.json
+2026-11-30 13:09:00 | INFO     | opendota_etl | === MULAI DATA CLEANING & TRANSFORMASI (127 hero) ===
+2026-11-30 13:09:00 | INFO     | opendota_etl | Transformasi selesai | heroes=127, snapshots=127, patches=62, daily_trend=889
+2026-11-30 13:09:00 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:09:00 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:09:00 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\database\warehouse.db) ===
+2026-11-30 13:09:00 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 3}
+2026-11-30 13:09:00 | INFO     | opendota_etl | === MULAI ANALISIS DATA WAREHOUSE ===
+2026-11-30 13:09:00 | INFO     | opendota_etl | Analisis selesai | heroes=127, pearson_r=0.3079, most_pop=Pudge, top_wr=Abaddon
+2026-11-30 13:09:00 | INFO     | opendota_etl | === MULAI PEMBUATAN VISUALISASI PNG ===
+2026-11-30 13:09:04 | INFO     | opendota_etl | Visualisasi selesai: 6 grafik PNG tersimpan di C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\outputs\visualizations
+2026-11-30 13:09:04 | INFO     | opendota_etl | PIPELINE SELESAI SUKSES dalam 4.01 detik | {'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 3}
+2026-11-30 13:09:06 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:09:06 | INFO     | opendota_etl | Validasi BERHASIL: 18/18 pemeriksaan lulus tanpa error.
+2026-11-30 13:09:06 | INFO     | opendota_etl | === MULAI VALIDASI DATASET ===
+2026-11-30 13:09:06 | ERROR    | opendota_etl | Validasi GAGAL (3 kegagalan): ['win_le_pick: invalid_rows=1', 'loss_equals_pick_minus_win: mismatches=1', 'win_rate_formula_accuracy: max_abs_diff=51.896820']
+2026-11-30 13:09:06 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-0\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:09:06 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 1}
+2026-11-30 13:09:06 | INFO     | opendota_etl | === MULAI LOADING DATA WAREHOUSE (C:\Users\abdil\AppData\Local\Temp\pytest-of-abdil\pytest-0\test_warehouse_idempotent_relo0\test_warehouse.db) ===
+2026-11-30 13:09:06 | INFO     | opendota_etl | Loading Data Warehouse BERHASIL | table_counts={'DIM_HERO': 127, 'DIM_TIME': 1, 'DIM_PATCH': 62, 'FACT_HERO_PERFORMANCE': 127, 'FACT_HERO_DAILY_TREND': 889, 'ETL_EXECUTION_LOG': 2}
+2026-11-30 13:09:35 | INFO     | opendota_etl | === MULAI PEMBUATAN VISUALISASI PNG ===
+2026-11-30 13:09:39 | INFO     | opendota_etl | Visualisasi selesai: 6 grafik PNG tersimpan di C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\outputs\visualizations
+2026-11-30 13:10:58 | INFO     | opendota_etl | === MULAI PEMBUATAN VISUALISASI PNG ===
+2026-11-30 13:11:02 | INFO     | opendota_etl | Visualisasi selesai: 6 grafik PNG tersimpan di C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\outputs\visualizations
+2026-11-30 13:11:27 | INFO     | opendota_etl | === MULAI PEMBUATAN VISUALISASI PNG ===
+2026-11-30 13:11:31 | INFO     | opendota_etl | Visualisasi selesai: 6 grafik PNG tersimpan di C:\Users\abdil\.gemini\antigravity\scratch\opendota-hero-analytics\outputs\visualizations

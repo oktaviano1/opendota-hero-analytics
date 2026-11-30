@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Temporary Office lock files
+~$*.docx
+~$*.xlsx
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Note: data/, database/, outputs/, documentation/ are tracked for UTS submission reproducibility
