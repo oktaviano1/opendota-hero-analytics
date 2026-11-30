@@ -63,7 +63,7 @@ jobs:
       - name: 5. Run Automated Data Quality & Warehouse Verification Tests
         run: |
           echo "=== Menjalankan Pengujian Otomatis (pytest) ==="
-          pytest -v tests/test_pipeline.py
+          python -m pytest -v tests/test_pipeline.py
 
       - name: 6. Print Warehouse Row Count Summary
         run: |
