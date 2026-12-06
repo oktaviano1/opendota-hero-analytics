@@ -1,18 +1,18 @@
 {
   "status": "SUCCESS",
-  "elapsed_seconds": 4.62,
+  "elapsed_seconds": 4.68,
   "source_mode": "live_api",
-  "snapshot_date": "2026-12-05",
-  "extracted_at_utc": "2026-12-05T08:56:16Z",
+  "snapshot_date": "2026-12-06",
+  "extracted_at_utc": "2026-12-06T08:42:08Z",
   "active_patch": "7.42",
   "validation_passed": "18/18",
   "warehouse_table_counts": {
     "DIM_HERO": 127,
-    "DIM_TIME": 5,
+    "DIM_TIME": 6,
     "DIM_PATCH": 62,
-    "FACT_HERO_PERFORMANCE": 635,
-    "FACT_HERO_DAILY_TREND": 4445,
-    "ETL_EXECUTION_LOG": 8
+    "FACT_HERO_PERFORMANCE": 762,
+    "FACT_HERO_DAILY_TREND": 5334,
+    "ETL_EXECUTION_LOG": 9
   },
   "charts_generated": 6,
   "chart_files": [
