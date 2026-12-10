@@ -1,15 +1,15 @@
 {
-  "extracted_at_utc": "2026-12-09T12:36:12Z",
-  "snapshot_date": "2026-12-09",
+  "extracted_at_utc": "2026-12-10T15:14:59Z",
+  "snapshot_date": "2026-12-10",
   "active_patch_id": 61,
   "active_patch_version": "7.42",
   "active_patch_date": "2026-11-18",
   "before_cleaning": {
-    "total_rows": 127,
-    "unique_hero_ids": 127,
+    "total_rows": 128,
+    "unique_hero_ids": 128,
     "duplicate_hero_ids": 0,
-    "columns_with_missing": 1,
-    "total_missing_cells_selected": 82,
+    "columns_with_missing": 0,
+    "total_missing_cells_selected": 0,
     "missing_values_by_column": {
       "id": 0,
       "name": 0,
@@ -38,7 +38,7 @@
       "base_attack_time": 0,
       "attack_point": 0,
       "move_speed": 0,
-      "turn_rate": 82,
+      "turn_rate": 0,
       "cm_enabled": 0,
       "legs": 0,
       "day_vision": 0,
@@ -76,35 +76,35 @@
     "invalid_win_gt_pick": 0,
     "negative_counts": 0,
     "zero_pick_heroes": 0,
-    "rank8_zero_count": 127
+    "rank8_zero_count": 128
   },
   "after_cleaning": {
-    "total_rows": 127,
-    "unique_hero_ids": 127,
+    "total_rows": 128,
+    "unique_hero_ids": 128,
     "duplicate_hero_ids": 0,
     "columns_with_missing": 0,
     "total_missing_cells_selected": 0,
     "invalid_win_gt_pick": 0,
     "negative_counts": 0,
     "zero_pick_heroes": 0,
-    "estimated_total_matches": 3099151.0,
-    "median_pick_rate_pct": 6.3741
+    "estimated_total_matches": 3255995.1,
+    "median_pick_rate_pct": 6.4013
   },
   "cleaning_actions": [
     "Menormalisasi nama hero (`localized_name`), pemetaan kode `primary_attr` (`str`/`agi`/`int`/`all`) ke label lengkap, serta penyeragaman format `roles` dipisahkan tanda `|`.",
-    "Menangani nilai kosong (`null`) pada kolom `turn_rate` sebanyak 82 hero menggunakan imputasi median nilai non-null (`0.8`) tanpa menghapus baris hero.",
+    "Menangani nilai kosong (`null`) pada kolom `turn_rate` sebanyak 0 hero menggunakan imputasi median nilai non-null (`0.6`) tanpa menghapus baris hero.",
     "Memeriksa dan menghapus duplikasi `hero_id`: ditemukan 0 duplikat.",
     "Memvalidasi konsistensi numerik `win_count <= pick_count` (koreksi clamp: 0 baris) dan menghitung `loss_count = pick_count - win_count`.",
     "Menghitung `win_rate = (win_count / pick_count) * 100%` dengan proteksi pembagian nol (`pick_count == 0 -> 0.0`).",
-    "Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 3,099,151.0` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `6.3741%`).",
-    "Mencatat temuan keterbatasan sumber API: 127 dari 127 hero memiliki `8_pick = 0` pada bracket Immortal (dampak kebijakan privasi data pertandingan rank tinggi Valve), sehingga agregasi utama menggunakan `pub_pick` dan `pub_win`.",
+    "Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 3,255,995.1` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `6.4013%`).",
+    "Mencatat temuan keterbatasan sumber API: 128 dari 128 hero memiliki `8_pick = 0` pada bracket Immortal (dampak kebijakan privasi data pertandingan rank tinggi Valve), sehingga agregasi utama menggunakan `pub_pick` dan `pub_win`.",
     "Memisahkan tren harian 7-hari bawaan API (`hero_daily_trend.csv`) dari akumulasi snapshot historis koleksi sendiri (`hero_snapshot.csv`) dengan mekanisme deduplikasi `(snapshot_date, hero_id)`."
   ],
   "dataset_row_counts": {
-    "heroes_clean.csv": 127,
-    "hero_performance.csv": 127,
-    "hero_snapshot.csv": 1143,
+    "heroes_clean.csv": 128,
+    "hero_performance.csv": 128,
+    "hero_snapshot.csv": 1271,
     "patch_reference.csv": 62,
-    "hero_daily_trend.csv": 889
+    "hero_daily_trend.csv": 896
   }
 }
