@@ -1,6 +1,6 @@
 {
-  "extracted_at_utc": "2026-12-11T16:17:10Z",
-  "snapshot_date": "2026-12-11",
+  "extracted_at_utc": "2026-12-12T15:31:14Z",
+  "snapshot_date": "2026-12-12",
   "active_patch_id": 61,
   "active_patch_version": "7.42",
   "active_patch_date": "2026-11-18",
@@ -87,8 +87,8 @@
     "invalid_win_gt_pick": 0,
     "negative_counts": 0,
     "zero_pick_heroes": 0,
-    "estimated_total_matches": 3263566.1,
-    "median_pick_rate_pct": 6.5257
+    "estimated_total_matches": 3172324.3,
+    "median_pick_rate_pct": 6.5583
   },
   "cleaning_actions": [
     "Menormalisasi nama hero (`localized_name`), pemetaan kode `primary_attr` (`str`/`agi`/`int`/`all`) ke label lengkap, serta penyeragaman format `roles` dipisahkan tanda `|`.",
@@ -96,14 +96,14 @@
     "Memeriksa dan menghapus duplikasi `hero_id`: ditemukan 0 duplikat.",
     "Memvalidasi konsistensi numerik `win_count <= pick_count` (koreksi clamp: 0 baris) dan menghitung `loss_count = pick_count - win_count`.",
     "Menghitung `win_rate = (win_count / pick_count) * 100%` dengan proteksi pembagian nol (`pick_count == 0 -> 0.0`).",
-    "Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 3,263,566.1` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `6.5257%`).",
+    "Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 3,172,324.3` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `6.5583%`).",
     "Mencatat temuan keterbatasan sumber API: 128 dari 128 hero memiliki `8_pick = 0` pada bracket Immortal (dampak kebijakan privasi data pertandingan rank tinggi Valve), sehingga agregasi utama menggunakan `pub_pick` dan `pub_win`.",
     "Memisahkan tren harian 7-hari bawaan API (`hero_daily_trend.csv`) dari akumulasi snapshot historis koleksi sendiri (`hero_snapshot.csv`) dengan mekanisme deduplikasi `(snapshot_date, hero_id)`."
   ],
   "dataset_row_counts": {
     "heroes_clean.csv": 128,
     "hero_performance.csv": 128,
-    "hero_snapshot.csv": 1399,
+    "hero_snapshot.csv": 1527,
     "patch_reference.csv": 62,
     "hero_daily_trend.csv": 896
   }
