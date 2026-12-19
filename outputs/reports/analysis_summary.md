@@ -1,97 +1,97 @@
 # Ringkasan Analisis Kinerja Hero dan Dinamika Meta Dota 2
 
-**Tanggal Snapshot Terbaru:** `2026-12-18`  
+**Tanggal Snapshot Terbaru:** `2026-12-19`  
 **Patch Aktif:** `7.42` (rilis `2026-11-18`)  
-**Jumlah Snapshot Tersimpan di Data Warehouse:** `18` tanggal snapshot
+**Jumlah Snapshot Tersimpan di Data Warehouse:** `19` tanggal snapshot
 
 ## 1. Gambaran Umum KPI
 
 - **Total Hero Dianalisis:** 128 hero
-- **Total Pick Publik (Jendela 7-Hari API):** 27,686,315 pick
-- **Estimasi Total Pertandingan Publik (5v5):** 2,768,632 pertandingan
-- **Rata-rata Win Rate:** 49.61% (Median: 49.73%, Std: 2.34%)
-- **Rentang Win Rate:** 42.16% (Nature's Prophet) s.d. 55.90% (Abaddon)
-- **Median Pick Rate:** 6.69% (Tertinggi: 43.70% pada Bex)
-- **Korelasi Popularitas vs Efektivitas:** Pearson `r = 0.2363`, Spearman `rho = 0.3390` (Korelasi linear positif lemah (r=0.2363); popularitas pemilihan hero tidak otomatis menjamin tingkat kemenangan tinggi.)
+- **Total Pick Publik (Jendela 7-Hari API):** 27,110,027 pick
+- **Estimasi Total Pertandingan Publik (5v5):** 2,711,003 pertandingan
+- **Rata-rata Win Rate:** 49.60% (Median: 49.77%, Std: 2.35%)
+- **Rentang Win Rate:** 42.16% (Nature's Prophet) s.d. 55.84% (Abaddon)
+- **Median Pick Rate:** 6.71% (Tertinggi: 40.76% pada Bex)
+- **Korelasi Popularitas vs Efektivitas:** Pearson `r = 0.2462`, Spearman `rho = 0.3367` (Korelasi linear positif lemah (r=0.2462); popularitas pemilihan hero tidak otomatis menjamin tingkat kemenangan tinggi.)
 
 ## 2. Distribusi 4 Kuadran Meta (Popularitas vs Efektivitas)
 
-- **Meta Dominant** (Pick Rate >= Median & Win Rate >= 50%): 39 hero
-- **Hidden Gem / Specialist** (Pick Rate < Median & Win Rate >= 50%): 17 hero
-- **Popular Underperformer** (Pick Rate >= Median & Win Rate < 50%): 25 hero
-- **Niche / Out-of-Meta** (Pick Rate < Median & Win Rate < 50%): 47 hero
+- **Meta Dominant** (Pick Rate >= Median & Win Rate >= 50%): 38 hero
+- **Hidden Gem / Specialist** (Pick Rate < Median & Win Rate >= 50%): 18 hero
+- **Popular Underperformer** (Pick Rate >= Median & Win Rate < 50%): 26 hero
+- **Niche / Out-of-Meta** (Pick Rate < Median & Win Rate < 50%): 46 hero
 
 ## 3. Top 10 Hero Berdasarkan Pick Count
 
 | No | Hero | Atribut | Pick Count | Pick Rate | Win Rate | Kuadran Meta |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Bex | Intelligence | 1,209,764 | 43.70% | 49.57% | Popular Underperformer |
-| 2 | Pudge | Strength | 721,989 | 26.08% | 49.26% | Popular Underperformer |
-| 3 | Sniper | Agility | 560,103 | 20.23% | 50.25% | Meta Dominant |
-| 4 | Lion | Intelligence | 552,818 | 19.97% | 49.41% | Popular Underperformer |
-| 5 | Earthshaker | Strength | 479,672 | 17.33% | 50.92% | Meta Dominant |
-| 6 | Monkey King | Agility | 462,340 | 16.70% | 51.01% | Meta Dominant |
-| 7 | Windranger | Universal | 456,691 | 16.50% | 50.57% | Meta Dominant |
-| 8 | Phantom Assassin | Agility | 444,677 | 16.06% | 50.88% | Meta Dominant |
-| 9 | Rubick | Intelligence | 435,815 | 15.74% | 48.08% | Popular Underperformer |
-| 10 | Invoker | Intelligence | 416,664 | 15.05% | 49.18% | Popular Underperformer |
+| 1 | Bex | Intelligence | 1,104,944 | 40.76% | 49.89% | Popular Underperformer |
+| 2 | Pudge | Strength | 702,789 | 25.92% | 49.21% | Popular Underperformer |
+| 3 | Sniper | Agility | 551,032 | 20.33% | 50.22% | Meta Dominant |
+| 4 | Lion | Intelligence | 540,966 | 19.95% | 49.37% | Popular Underperformer |
+| 5 | Earthshaker | Strength | 469,043 | 17.30% | 50.87% | Meta Dominant |
+| 6 | Monkey King | Agility | 451,097 | 16.64% | 50.97% | Meta Dominant |
+| 7 | Windranger | Universal | 448,106 | 16.53% | 50.50% | Meta Dominant |
+| 8 | Phantom Assassin | Agility | 437,495 | 16.14% | 50.89% | Meta Dominant |
+| 9 | Rubick | Intelligence | 426,214 | 15.72% | 48.05% | Popular Underperformer |
+| 10 | Axe | Strength | 410,744 | 15.15% | 49.81% | Popular Underperformer |
 
 ## 4. Top 10 Hero Berdasarkan Win Rate
 
 | No | Hero | Atribut | Win Rate | Pick Count | Pick Rate | Kuadran Meta |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Abaddon | Universal | 55.90% | 295,431 | 10.67% | Meta Dominant |
-| 2 | Wraith King | Strength | 54.45% | 362,041 | 13.08% | Meta Dominant |
-| 3 | Omniknight | Strength | 54.31% | 186,725 | 6.74% | Meta Dominant |
-| 4 | Riki | Agility | 54.11% | 276,036 | 9.97% | Meta Dominant |
-| 5 | Spectre | Agility | 53.81% | 219,663 | 7.93% | Meta Dominant |
-| 6 | Dazzle | Universal | 53.43% | 220,352 | 7.96% | Meta Dominant |
-| 7 | Meepo | Universal | 53.36% | 64,653 | 2.34% | Hidden Gem / Specialist |
-| 8 | Shadow Shaman | Intelligence | 53.27% | 381,509 | 13.78% | Meta Dominant |
-| 9 | Silencer | Intelligence | 52.96% | 298,477 | 10.78% | Meta Dominant |
-| 10 | Nyx Assassin | Universal | 52.95% | 192,872 | 6.97% | Meta Dominant |
+| 1 | Abaddon | Universal | 55.84% | 287,182 | 10.59% | Meta Dominant |
+| 2 | Wraith King | Strength | 54.35% | 358,146 | 13.21% | Meta Dominant |
+| 3 | Omniknight | Strength | 54.33% | 184,179 | 6.79% | Meta Dominant |
+| 4 | Riki | Agility | 54.09% | 267,300 | 9.86% | Meta Dominant |
+| 5 | Spectre | Agility | 53.87% | 212,892 | 7.85% | Meta Dominant |
+| 6 | Meepo | Universal | 53.60% | 64,783 | 2.39% | Hidden Gem / Specialist |
+| 7 | Dazzle | Universal | 53.43% | 215,620 | 7.95% | Meta Dominant |
+| 8 | Shadow Shaman | Intelligence | 53.31% | 373,604 | 13.78% | Meta Dominant |
+| 9 | Silencer | Intelligence | 52.91% | 290,698 | 10.72% | Meta Dominant |
+| 10 | Nyx Assassin | Universal | 52.87% | 189,194 | 6.98% | Meta Dominant |
 
 ## 5. Top 5 Hero Populer Tetapi Kurang Efektif (*Popular Underperformers*)
 
 | No | Hero | Pick Count | Pick Rate | Win Rate |
 |---:|---|---:|---:|---:|
-| 1 | Bex | 1,209,764 | 43.70% | 49.57% |
-| 2 | Pudge | 721,989 | 26.08% | 49.26% |
-| 3 | Lion | 552,818 | 19.97% | 49.41% |
-| 4 | Rubick | 435,815 | 15.74% | 48.08% |
-| 5 | Invoker | 416,664 | 15.05% | 49.18% |
+| 1 | Bex | 1,104,944 | 40.76% | 49.89% |
+| 2 | Pudge | 702,789 | 25.92% | 49.21% |
+| 3 | Lion | 540,966 | 19.95% | 49.37% |
+| 4 | Rubick | 426,214 | 15.72% | 48.05% |
+| 5 | Axe | 410,744 | 15.15% | 49.81% |
 
 ## 6. Top 5 Hero dengan Performa Paling Stabil (6 Hari Penuh Terakhir)
 
 | No | Hero | Rata-rata Daily WR | Std Dev Daily WR | Total 6-Hari Pick |
 |---:|---|---:|---:|---:|
-| 1 | Magnus | 49.94% | 0.1160% | 329,584 |
-| 2 | Earthshaker | 50.91% | 0.1200% | 468,508 |
-| 3 | Shadow Fiend | 47.30% | 0.1332% | 281,296 |
-| 4 | Weaver | 50.89% | 0.1397% | 218,651 |
-| 5 | Grimstroke | 52.47% | 0.1447% | 185,484 |
+| 1 | Anti-Mage | 48.05% | 0.0913% | 340,351 |
+| 2 | Earthshaker | 50.87% | 0.0925% | 457,010 |
+| 3 | Shadow Fiend | 47.32% | 0.1386% | 276,177 |
+| 4 | Lion | 49.38% | 0.1407% | 525,735 |
+| 5 | Zeus | 49.13% | 0.1417% | 299,033 |
 
 ## 7. Perbandingan Berdasarkan Atribut Primer
 
 | Atribut Primer | Jumlah Hero | Rata-rata Win Rate | Rata-rata Pick Rate | Total Pick |
 |---|---:|---:|---:|---:|
-| Universal | 23 | 49.78% | 6.17% | 3,927,002 |
-| Strength | 36 | 49.60% | 7.69% | 7,668,503 |
-| Intelligence | 35 | 49.57% | 8.77% | 8,502,993 |
-| Agility | 34 | 49.53% | 8.06% | 7,587,817 |
+| Universal | 23 | 49.76% | 6.19% | 3,858,502 |
+| Strength | 36 | 49.61% | 7.76% | 7,571,471 |
+| Intelligence | 35 | 49.56% | 8.68% | 8,239,761 |
+| Agility | 34 | 49.52% | 8.07% | 7,440,293 |
 
 ## 8. Perbandingan Berdasarkan Peran Utama (*Primary Role*)
 
 | Peran Utama | Jumlah Hero | Rata-rata Win Rate | Rata-rata Pick Rate | Total Pick |
 |---|---:|---:|---:|---:|
-| Disabler | 3 | 50.12% | 12.08% | 1,003,760 |
-| Support | 39 | 50.05% | 8.60% | 9,289,235 |
-| Initiator | 12 | 49.63% | 6.38% | 2,118,195 |
-| Carry | 66 | 49.53% | 7.73% | 14,124,138 |
-| Escape | 1 | 49.05% | 4.75% | 131,635 |
-| Durable | 2 | 48.00% | 3.59% | 198,590 |
-| Nuker | 5 | 47.53% | 5.93% | 820,762 |
+| Disabler | 3 | 50.07% | 12.03% | 978,447 |
+| Support | 39 | 50.03% | 8.52% | 9,003,679 |
+| Initiator | 12 | 49.64% | 6.41% | 2,085,889 |
+| Carry | 66 | 49.53% | 7.77% | 13,910,458 |
+| Escape | 1 | 48.92% | 4.75% | 128,736 |
+| Durable | 2 | 48.07% | 3.67% | 198,987 |
+| Nuker | 5 | 47.53% | 5.93% | 803,831 |
 
 ## 9. Catatan Metodologis Dinamika Meta
 
-Data Warehouse telah mengumpulkan 18 titik tanggal snapshot mandiri beserta deret harian 7-hari bawaan API, memungkinkan pembandingan lintas-tanggal.
+Data Warehouse telah mengumpulkan 19 titik tanggal snapshot mandiri beserta deret harian 7-hari bawaan API, memungkinkan pembandingan lintas-tanggal.
