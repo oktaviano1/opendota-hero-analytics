@@ -1,13 +1,13 @@
 {
   "extraction_metadata": {
     "source_endpoint": "https://api.opendota.com/api/metadata",
-    "extracted_at_utc": "2026-12-20T06:02:15Z",
-    "extracted_at_wib": "2026-12-20T13:02:15+07:00",
+    "extracted_at_utc": "2026-12-21T07:05:01Z",
+    "extracted_at_wib": "2026-12-21T14:05:01+07:00",
     "http_metadata": {
       "status_code": "200",
       "rate_limit_remaining_minute": "N/A",
       "rate_limit_remaining_day": "N/A",
-      "server_date": "Sun, 20 Dec 2026 06:02:18 GMT"
+      "server_date": "Mon, 21 Dec 2026 07:05:05 GMT"
     }
   },
   "data": {
