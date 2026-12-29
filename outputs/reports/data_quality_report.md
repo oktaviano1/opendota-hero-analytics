@@ -1,7 +1,7 @@
 # Laporan Kualitas Data (Sebelum dan Sesudah Cleaning)
 
-**Waktu Ekstraksi (UTC):** `2026-12-28T07:56:13Z`  
-**Tanggal Snapshot:** `2026-12-28`  
+**Waktu Ekstraksi (UTC):** `2026-12-29T08:02:52Z`  
+**Tanggal Snapshot:** `2026-12-29`  
 **Patch Aktif Terdeteksi:** `7.42` (rilis `2026-11-18`)
 
 ## 1. Ringkasan Perbandingan Kualitas Data
@@ -31,6 +31,6 @@
 - Memeriksa dan menghapus duplikasi `hero_id`: ditemukan 0 duplikat.
 - Memvalidasi konsistensi numerik `win_count <= pick_count` (koreksi clamp: 0 baris) dan menghitung `loss_count = pick_count - win_count`.
 - Menghitung `win_rate = (win_count / pick_count) * 100%` dengan proteksi pembagian nol (`pick_count == 0 -> 0.0`).
-- Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 2,992,835.6` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `7.0517%`).
+- Menghitung `pick_rate` berbasis estimasi total pertandingan 5v5 (`SUM(pub_pick) / 10 = 3,049,556.4` pertandingan), `effectiveness_score`, dan klasifikasi 4 kuadran `meta_quadrant` (median pick rate = `7.0601%`).
 - Mencatat temuan keterbatasan sumber API: 128 dari 128 hero memiliki `8_pick = 0` pada bracket Immortal (dampak kebijakan privasi data pertandingan rank tinggi Valve), sehingga agregasi utama menggunakan `pub_pick` dan `pub_win`.
 - Memisahkan tren harian 7-hari bawaan API (`hero_daily_trend.csv`) dari akumulasi snapshot historis koleksi sendiri (`hero_snapshot.csv`) dengan mekanisme deduplikasi `(snapshot_date, hero_id)`.
