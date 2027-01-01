@@ -1,15 +1,15 @@
 {
   "extraction_metadata": {
     "source_endpoint": "https://api.opendota.com/api/constants/patch",
-    "extracted_at_utc": "2026-12-31T07:50:51Z",
-    "extracted_at_wib": "2026-12-31T14:50:51+07:00",
-    "snapshot_date": "2026-12-31",
+    "extracted_at_utc": "2027-01-01T08:00:47Z",
+    "extracted_at_wib": "2027-01-01T15:00:47+07:00",
+    "snapshot_date": "2027-01-01",
     "record_count": 62,
     "http_metadata": {
       "status_code": "200",
       "rate_limit_remaining_minute": "58",
-      "rate_limit_remaining_day": "2874",
-      "server_date": "Thu, 31 Dec 2026 07:50:52 GMT"
+      "rate_limit_remaining_day": "2998",
+      "server_date": "Fri, 01 Jan 2027 08:00:49 GMT"
     }
   },
   "data": [

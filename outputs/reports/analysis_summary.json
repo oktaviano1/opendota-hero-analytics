@@ -1,34 +1,34 @@
 {
   "overview": {
-    "latest_snapshot_date": "2026-12-31",
+    "latest_snapshot_date": "2027-01-01",
     "active_patch_version": "7.42",
     "active_patch_date": "2026-11-18",
     "total_heroes": 128,
-    "total_pub_picks": 31404518,
-    "estimated_total_matches": 3140451.8,
-    "mean_win_rate": 50.2059,
-    "median_win_rate": 50.1324,
-    "std_win_rate": 2.3821,
-    "min_win_rate": 43.4691,
+    "total_pub_picks": 30500882,
+    "estimated_total_matches": 3050088.2,
+    "mean_win_rate": 50.1891,
+    "median_win_rate": 50.1058,
+    "std_win_rate": 2.3772,
+    "min_win_rate": 43.4919,
     "lowest_win_rate_hero": "Nature's Prophet",
-    "max_win_rate": 56.5631,
+    "max_win_rate": 56.4231,
     "highest_win_rate_hero": "Visage",
-    "median_pick_rate": 7.1292,
-    "max_pick_rate": 28.3437,
+    "median_pick_rate": 7.0957,
+    "max_pick_rate": 28.1526,
     "most_popular_hero": "Bex",
-    "most_popular_pick_count": 890121,
-    "snapshot_dates_collected": 31,
+    "most_popular_pick_count": 858679,
+    "snapshot_dates_collected": 32,
     "total_patches_in_dim": 62
   },
   "popularity_vs_effectiveness": {
-    "pearson_r": -0.1387,
-    "spearman_rho": -0.1523,
-    "interpretation": "Korelasi linear negatif sangat lemah (r=-0.1387); popularitas pemilihan hero tidak otomatis menjamin tingkat kemenangan tinggi.",
+    "pearson_r": -0.1282,
+    "spearman_rho": -0.1406,
+    "interpretation": "Korelasi linear negatif sangat lemah (r=-0.1282); popularitas pemilihan hero tidak otomatis menjamin tingkat kemenangan tinggi.",
     "quadrant_counts": {
-      "Hidden Gem / Specialist": 36,
-      "Popular Underperformer": 35,
-      "Meta Dominant": 29,
-      "Niche / Out-of-Meta": 28
+      "Hidden Gem / Specialist": 38,
+      "Popular Underperformer": 34,
+      "Meta Dominant": 30,
+      "Niche / Out-of-Meta": 26
     }
   },
   "top10_pick_count": [
@@ -38,12 +38,12 @@
       "primary_attribute": "Intelligence",
       "attack_type": "Ranged",
       "primary_role": "Support",
-      "pick_count": 890121,
-      "win_count": 451455,
-      "loss_count": 438666,
-      "pick_rate": 28.3437,
-      "win_rate": 50.7184,
-      "effectiveness_score": 4.2741,
+      "pick_count": 858679,
+      "win_count": 433427,
+      "loss_count": 425252,
+      "pick_rate": 28.1526,
+      "win_rate": 50.476,
+      "effectiveness_score": 2.8245,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -52,12 +52,12 @@
       "primary_attribute": "Strength",
       "attack_type": "Melee",
       "primary_role": "Disabler",
-      "pick_count": 803197,
-      "win_count": 391788,
-      "loss_count": 411409,
-      "pick_rate": 25.5758,
-      "win_rate": 48.7786,
-      "effectiveness_score": -7.2122,
+      "pick_count": 779850,
+      "win_count": 379419,
+      "loss_count": 400431,
+      "pick_rate": 25.5681,
+      "win_rate": 48.6528,
+      "effectiveness_score": -7.9377,
       "meta_quadrant": "Popular Underperformer"
     },
     {
@@ -66,12 +66,12 @@
       "primary_attribute": "Intelligence",
       "attack_type": "Ranged",
       "primary_role": "Support",
-      "pick_count": 664699,
-      "win_count": 319168,
-      "loss_count": 345531,
-      "pick_rate": 21.1657,
-      "win_rate": 48.0169,
-      "effectiveness_score": -11.5468,
+      "pick_count": 637802,
+      "win_count": 308780,
+      "loss_count": 329022,
+      "pick_rate": 20.9109,
+      "win_rate": 48.4131,
+      "effectiveness_score": -9.2115,
       "meta_quadrant": "Popular Underperformer"
     },
     {
@@ -80,12 +80,12 @@
       "primary_attribute": "Agility",
       "attack_type": "Ranged",
       "primary_role": "Carry",
-      "pick_count": 612625,
-      "win_count": 303432,
-      "loss_count": 309193,
-      "pick_rate": 19.5075,
-      "win_rate": 49.5298,
-      "effectiveness_score": -2.7211,
+      "pick_count": 593027,
+      "win_count": 294690,
+      "loss_count": 298337,
+      "pick_rate": 19.4429,
+      "win_rate": 49.6925,
+      "effectiveness_score": -1.7752,
       "meta_quadrant": "Popular Underperformer"
     },
     {
@@ -94,12 +94,12 @@
       "primary_attribute": "Strength",
       "attack_type": "Melee",
       "primary_role": "Support",
-      "pick_count": 558626,
-      "win_count": 284687,
-      "loss_count": 273939,
-      "pick_rate": 17.7881,
-      "win_rate": 50.962,
-      "effectiveness_score": 5.5287,
+      "pick_count": 543151,
+      "win_count": 276007,
+      "loss_count": 267144,
+      "pick_rate": 17.8077,
+      "win_rate": 50.8159,
+      "effectiveness_score": 4.6791,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -108,12 +108,12 @@
       "primary_attribute": "Universal",
       "attack_type": "Ranged",
       "primary_role": "Carry",
-      "pick_count": 542871,
-      "win_count": 269444,
-      "loss_count": 273427,
-      "pick_rate": 17.2864,
-      "win_rate": 49.6332,
-      "effectiveness_score": -2.1035,
+      "pick_count": 531245,
+      "win_count": 262343,
+      "loss_count": 268902,
+      "pick_rate": 17.4174,
+      "win_rate": 49.3827,
+      "effectiveness_score": -3.5342,
       "meta_quadrant": "Popular Underperformer"
     },
     {
@@ -122,26 +122,12 @@
       "primary_attribute": "Intelligence",
       "attack_type": "Ranged",
       "primary_role": "Support",
-      "pick_count": 511185,
-      "win_count": 245021,
-      "loss_count": 266164,
-      "pick_rate": 16.2774,
-      "win_rate": 47.932,
-      "effectiveness_score": -11.8053,
-      "meta_quadrant": "Popular Underperformer"
-    },
-    {
-      "hero_id": 84,
-      "hero_name": "Ogre Magi",
-      "primary_attribute": "Strength",
-      "attack_type": "Melee",
-      "primary_role": "Support",
-      "pick_count": 489222,
-      "win_count": 237166,
-      "loss_count": 252056,
-      "pick_rate": 15.5781,
-      "win_rate": 48.4782,
-      "effectiveness_score": -8.6583,
+      "pick_count": 498758,
+      "win_count": 237966,
+      "loss_count": 260792,
+      "pick_rate": 16.3522,
+      "win_rate": 47.7117,
+      "effectiveness_score": -13.0385,
       "meta_quadrant": "Popular Underperformer"
     },
     {
@@ -150,12 +136,12 @@
       "primary_attribute": "Agility",
       "attack_type": "Melee",
       "primary_role": "Carry",
-      "pick_count": 487882,
-      "win_count": 246283,
-      "loss_count": 241599,
-      "pick_rate": 15.5354,
-      "win_rate": 50.48,
-      "effectiveness_score": 2.7304,
+      "pick_count": 472029,
+      "win_count": 237989,
+      "loss_count": 234040,
+      "pick_rate": 15.4759,
+      "win_rate": 50.4183,
+      "effectiveness_score": 2.3734,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -164,12 +150,26 @@
       "primary_attribute": "Intelligence",
       "attack_type": "Ranged",
       "primary_role": "Carry",
-      "pick_count": 482332,
-      "win_count": 233418,
-      "loss_count": 248914,
-      "pick_rate": 15.3587,
-      "win_rate": 48.3936,
-      "effectiveness_score": -9.1297,
+      "pick_count": 470612,
+      "win_count": 226395,
+      "loss_count": 244217,
+      "pick_rate": 15.4295,
+      "win_rate": 48.1065,
+      "effectiveness_score": -10.7412,
+      "meta_quadrant": "Popular Underperformer"
+    },
+    {
+      "hero_id": 84,
+      "hero_name": "Ogre Magi",
+      "primary_attribute": "Strength",
+      "attack_type": "Melee",
+      "primary_role": "Support",
+      "pick_count": 465424,
+      "win_count": 229184,
+      "loss_count": 236240,
+      "pick_rate": 15.2594,
+      "win_rate": 49.242,
+      "effectiveness_score": -4.2962,
       "meta_quadrant": "Popular Underperformer"
     }
   ],
@@ -180,12 +180,12 @@
       "primary_attribute": "Universal",
       "attack_type": "Ranged",
       "primary_role": "Support",
-      "pick_count": 66059,
-      "win_count": 37365,
-      "loss_count": 28694,
-      "pick_rate": 2.1035,
-      "win_rate": 56.5631,
-      "effectiveness_score": 31.6337,
+      "pick_count": 64743,
+      "win_count": 36530,
+      "loss_count": 28213,
+      "pick_rate": 2.1227,
+      "win_rate": 56.4231,
+      "effectiveness_score": 30.9028,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
@@ -194,12 +194,12 @@
       "primary_attribute": "Universal",
       "attack_type": "Melee",
       "primary_role": "Carry",
-      "pick_count": 83100,
-      "win_count": 46794,
-      "loss_count": 36306,
-      "pick_rate": 2.6461,
-      "win_rate": 56.3105,
-      "effectiveness_score": 31.0452,
+      "pick_count": 81473,
+      "win_count": 45796,
+      "loss_count": 35677,
+      "pick_rate": 2.6712,
+      "win_rate": 56.21,
+      "effectiveness_score": 30.4974,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
@@ -208,12 +208,12 @@
       "primary_attribute": "Strength",
       "attack_type": "Melee",
       "primary_role": "Support",
-      "pick_count": 251067,
-      "win_count": 139738,
-      "loss_count": 111329,
-      "pick_rate": 7.9946,
-      "win_rate": 55.6577,
-      "effectiveness_score": 30.5504,
+      "pick_count": 246059,
+      "win_count": 136851,
+      "loss_count": 109208,
+      "pick_rate": 8.0673,
+      "win_rate": 55.6171,
+      "effectiveness_score": 30.282,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -222,12 +222,12 @@
       "primary_attribute": "Agility",
       "attack_type": "Ranged",
       "primary_role": "Carry",
-      "pick_count": 41124,
-      "win_count": 22526,
-      "loss_count": 18598,
-      "pick_rate": 1.3095,
-      "win_rate": 54.7758,
-      "effectiveness_score": 22.036,
+      "pick_count": 40197,
+      "win_count": 22229,
+      "loss_count": 17968,
+      "pick_rate": 1.3179,
+      "win_rate": 55.3001,
+      "effectiveness_score": 24.4027,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
@@ -236,12 +236,12 @@
       "primary_attribute": "Agility",
       "attack_type": "Melee",
       "primary_role": "Carry",
-      "pick_count": 254724,
-      "win_count": 139301,
-      "loss_count": 115423,
-      "pick_rate": 8.1111,
-      "win_rate": 54.687,
-      "effectiveness_score": 25.3383,
+      "pick_count": 247684,
+      "win_count": 135204,
+      "loss_count": 112480,
+      "pick_rate": 8.1206,
+      "win_rate": 54.5873,
+      "effectiveness_score": 24.7434,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -250,12 +250,12 @@
       "primary_attribute": "Intelligence",
       "attack_type": "Ranged",
       "primary_role": "Support",
-      "pick_count": 50593,
-      "win_count": 27610,
-      "loss_count": 22983,
-      "pick_rate": 1.611,
-      "win_rate": 54.5728,
-      "effectiveness_score": 21.5109,
+      "pick_count": 49433,
+      "win_count": 26924,
+      "loss_count": 22509,
+      "pick_rate": 1.6207,
+      "win_rate": 54.4656,
+      "effectiveness_score": 20.9616,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
@@ -264,27 +264,13 @@
       "primary_attribute": "Strength",
       "attack_type": "Melee",
       "primary_role": "Initiator",
-      "pick_count": 60681,
-      "win_count": 32977,
-      "loss_count": 27704,
-      "pick_rate": 1.9322,
-      "win_rate": 54.3449,
-      "effectiveness_score": 20.7819,
+      "pick_count": 58696,
+      "win_count": 31907,
+      "loss_count": 26789,
+      "pick_rate": 1.9244,
+      "win_rate": 54.3598,
+      "effectiveness_score": 20.7902,
       "meta_quadrant": "Hidden Gem / Specialist"
-    },
-    {
-      "hero_id": 32,
-      "hero_name": "Riki",
-      "primary_attribute": "Agility",
-      "attack_type": "Melee",
-      "primary_role": "Carry",
-      "pick_count": 284693,
-      "win_count": 154075,
-      "loss_count": 130618,
-      "pick_rate": 9.0654,
-      "win_rate": 54.1197,
-      "effectiveness_score": 22.4704,
-      "meta_quadrant": "Meta Dominant"
     },
     {
       "hero_id": 42,
@@ -292,12 +278,26 @@
       "primary_attribute": "Strength",
       "attack_type": "Melee",
       "primary_role": "Carry",
-      "pick_count": 397222,
-      "win_count": 214702,
-      "loss_count": 182520,
-      "pick_rate": 12.6486,
-      "win_rate": 54.0509,
-      "effectiveness_score": 22.6811,
+      "pick_count": 385715,
+      "win_count": 208938,
+      "loss_count": 176777,
+      "pick_rate": 12.646,
+      "win_rate": 54.169,
+      "effectiveness_score": 23.2891,
+      "meta_quadrant": "Meta Dominant"
+    },
+    {
+      "hero_id": 32,
+      "hero_name": "Riki",
+      "primary_attribute": "Agility",
+      "attack_type": "Melee",
+      "primary_role": "Carry",
+      "pick_count": 277147,
+      "win_count": 149766,
+      "loss_count": 127381,
+      "pick_rate": 9.0865,
+      "win_rate": 54.0385,
+      "effectiveness_score": 21.9804,
       "meta_quadrant": "Meta Dominant"
     },
     {
@@ -306,12 +306,12 @@
       "primary_attribute": "Agility",
       "attack_type": "Melee",
       "primary_role": "Carry",
-      "pick_count": 167537,
-      "win_count": 89793,
-      "loss_count": 77744,
-      "pick_rate": 5.3348,
-      "win_rate": 53.5959,
-      "effectiveness_score": 18.7854,
+      "pick_count": 162866,
+      "win_count": 87248,
+      "loss_count": 75618,
+      "pick_rate": 5.3397,
+      "win_rate": 53.5704,
+      "effectiveness_score": 18.6083,
       "meta_quadrant": "Hidden Gem / Specialist"
     }
   ],
@@ -320,91 +320,91 @@
       "hero_id": 53,
       "hero_name": "Nature's Prophet",
       "primary_attribute": "Universal",
-      "pick_count": 208148,
-      "pick_rate": 6.628,
-      "win_rate": 43.4691,
+      "pick_count": 202148,
+      "pick_rate": 6.6276,
+      "win_rate": 43.4919,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
       "hero_id": 25,
       "hero_name": "Lina",
       "primary_attribute": "Intelligence",
-      "pick_count": 258726,
-      "pick_rate": 8.2385,
-      "win_rate": 44.7002,
+      "pick_count": 247645,
+      "pick_rate": 8.1193,
+      "win_rate": 45.1521,
       "meta_quadrant": "Popular Underperformer"
     },
     {
-      "hero_id": 59,
-      "hero_name": "Huskar",
-      "primary_attribute": "Strength",
-      "pick_count": 162538,
-      "pick_rate": 5.1756,
-      "win_rate": 45.7924,
+      "hero_id": 145,
+      "hero_name": "Kez",
+      "primary_attribute": "Agility",
+      "pick_count": 180731,
+      "pick_rate": 5.9254,
+      "win_rate": 45.9268,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
       "hero_id": 98,
       "hero_name": "Timbersaw",
       "primary_attribute": "Strength",
-      "pick_count": 122561,
-      "pick_rate": 3.9027,
-      "win_rate": 46.208,
-      "meta_quadrant": "Niche / Out-of-Meta"
-    },
-    {
-      "hero_id": 145,
-      "hero_name": "Kez",
-      "primary_attribute": "Agility",
-      "pick_count": 185097,
-      "pick_rate": 5.894,
-      "win_rate": 46.2595,
+      "pick_count": 119307,
+      "pick_rate": 3.9116,
+      "win_rate": 46.1716,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
       "hero_id": 34,
       "hero_name": "Tinker",
       "primary_attribute": "Intelligence",
-      "pick_count": 142848,
-      "pick_rate": 4.5486,
-      "win_rate": 46.5341,
+      "pick_count": 140573,
+      "pick_rate": 4.6088,
+      "win_rate": 46.398,
+      "meta_quadrant": "Niche / Out-of-Meta"
+    },
+    {
+      "hero_id": 59,
+      "hero_name": "Huskar",
+      "primary_attribute": "Strength",
+      "pick_count": 153924,
+      "pick_rate": 5.0465,
+      "win_rate": 46.5632,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
       "hero_id": 128,
       "hero_name": "Snapfire",
       "primary_attribute": "Universal",
-      "pick_count": 151018,
-      "pick_rate": 4.8088,
-      "win_rate": 46.6898,
-      "meta_quadrant": "Niche / Out-of-Meta"
-    },
-    {
-      "hero_id": 96,
-      "hero_name": "Centaur Warrunner",
-      "primary_attribute": "Strength",
-      "pick_count": 132126,
-      "pick_rate": 4.2072,
-      "win_rate": 47.0513,
+      "pick_count": 146282,
+      "pick_rate": 4.796,
+      "win_rate": 46.6681,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
       "hero_id": 46,
       "hero_name": "Templar Assassin",
       "primary_attribute": "Agility",
-      "pick_count": 138578,
-      "pick_rate": 4.4127,
-      "win_rate": 47.0854,
+      "pick_count": 134610,
+      "pick_rate": 4.4133,
+      "win_rate": 46.8472,
       "meta_quadrant": "Niche / Out-of-Meta"
     },
     {
-      "hero_id": 6,
-      "hero_name": "Drow Ranger",
+      "hero_id": 11,
+      "hero_name": "Shadow Fiend",
       "primary_attribute": "Agility",
-      "pick_count": 348671,
-      "pick_rate": 11.1026,
-      "win_rate": 47.1192,
+      "pick_count": 332587,
+      "pick_rate": 10.9042,
+      "win_rate": 47.056,
       "meta_quadrant": "Popular Underperformer"
+    },
+    {
+      "hero_id": 120,
+      "hero_name": "Pangolier",
+      "primary_attribute": "Universal",
+      "pick_count": 77236,
+      "pick_rate": 2.5323,
+      "win_rate": 47.0661,
+      "meta_quadrant": "Niche / Out-of-Meta"
     }
   ],
   "top10_effectiveness": [
@@ -412,100 +412,100 @@
       "hero_id": 92,
       "hero_name": "Visage",
       "primary_attribute": "Universal",
-      "pick_count": 66059,
-      "pick_rate": 2.1035,
-      "win_rate": 56.5631,
-      "effectiveness_score": 31.6337,
+      "pick_count": 64743,
+      "pick_rate": 2.1227,
+      "win_rate": 56.4231,
+      "effectiveness_score": 30.9028,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
       "hero_id": 82,
       "hero_name": "Meepo",
       "primary_attribute": "Universal",
-      "pick_count": 83100,
-      "pick_rate": 2.6461,
-      "win_rate": 56.3105,
-      "effectiveness_score": 31.0452,
+      "pick_count": 81473,
+      "pick_rate": 2.6712,
+      "win_rate": 56.21,
+      "effectiveness_score": 30.4974,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
       "hero_id": 57,
       "hero_name": "Omniknight",
       "primary_attribute": "Strength",
-      "pick_count": 251067,
-      "pick_rate": 7.9946,
-      "win_rate": 55.6577,
-      "effectiveness_score": 30.5504,
+      "pick_count": 246059,
+      "pick_rate": 8.0673,
+      "win_rate": 55.6171,
+      "effectiveness_score": 30.282,
       "meta_quadrant": "Meta Dominant"
     },
     {
       "hero_id": 67,
       "hero_name": "Spectre",
       "primary_attribute": "Agility",
-      "pick_count": 254724,
-      "pick_rate": 8.1111,
-      "win_rate": 54.687,
-      "effectiveness_score": 25.3383,
-      "meta_quadrant": "Meta Dominant"
-    },
-    {
-      "hero_id": 42,
-      "hero_name": "Wraith King",
-      "primary_attribute": "Strength",
-      "pick_count": 397222,
-      "pick_rate": 12.6486,
-      "win_rate": 54.0509,
-      "effectiveness_score": 22.6811,
-      "meta_quadrant": "Meta Dominant"
-    },
-    {
-      "hero_id": 32,
-      "hero_name": "Riki",
-      "primary_attribute": "Agility",
-      "pick_count": 284693,
-      "pick_rate": 9.0654,
-      "win_rate": 54.1197,
-      "effectiveness_score": 22.4704,
+      "pick_count": 247684,
+      "pick_rate": 8.1206,
+      "win_rate": 54.5873,
+      "effectiveness_score": 24.7434,
       "meta_quadrant": "Meta Dominant"
     },
     {
       "hero_id": 80,
       "hero_name": "Lone Druid",
       "primary_attribute": "Agility",
-      "pick_count": 41124,
-      "pick_rate": 1.3095,
-      "win_rate": 54.7758,
-      "effectiveness_score": 22.036,
+      "pick_count": 40197,
+      "pick_rate": 1.3179,
+      "win_rate": 55.3001,
+      "effectiveness_score": 24.4027,
       "meta_quadrant": "Hidden Gem / Specialist"
+    },
+    {
+      "hero_id": 42,
+      "hero_name": "Wraith King",
+      "primary_attribute": "Strength",
+      "pick_count": 385715,
+      "pick_rate": 12.646,
+      "win_rate": 54.169,
+      "effectiveness_score": 23.2891,
+      "meta_quadrant": "Meta Dominant"
+    },
+    {
+      "hero_id": 32,
+      "hero_name": "Riki",
+      "primary_attribute": "Agility",
+      "pick_count": 277147,
+      "pick_rate": 9.0865,
+      "win_rate": 54.0385,
+      "effectiveness_score": 21.9804,
+      "meta_quadrant": "Meta Dominant"
     },
     {
       "hero_id": 66,
       "hero_name": "Chen",
       "primary_attribute": "Intelligence",
-      "pick_count": 50593,
-      "pick_rate": 1.611,
-      "win_rate": 54.5728,
-      "effectiveness_score": 21.5109,
+      "pick_count": 49433,
+      "pick_rate": 1.6207,
+      "win_rate": 54.4656,
+      "effectiveness_score": 20.9616,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
       "hero_id": 103,
       "hero_name": "Elder Titan",
       "primary_attribute": "Strength",
-      "pick_count": 60681,
-      "pick_rate": 1.9322,
-      "win_rate": 54.3449,
-      "effectiveness_score": 20.7819,
+      "pick_count": 58696,
+      "pick_rate": 1.9244,
+      "win_rate": 54.3598,
+      "effectiveness_score": 20.7902,
       "meta_quadrant": "Hidden Gem / Specialist"
     },
     {
       "hero_id": 4,
       "hero_name": "Bloodseeker",
       "primary_attribute": "Agility",
-      "pick_count": 167537,
-      "pick_rate": 5.3348,
-      "win_rate": 53.5959,
-      "effectiveness_score": 18.7854,
+      "pick_count": 162866,
+      "pick_rate": 5.3397,
+      "win_rate": 53.5704,
+      "effectiveness_score": 18.6083,
       "meta_quadrant": "Hidden Gem / Specialist"
     }
   ],
@@ -514,46 +514,46 @@
       "hero_id": 57,
       "hero_name": "Omniknight",
       "primary_attribute": "Strength",
-      "pick_count": 251067,
-      "pick_rate": 7.9946,
-      "win_rate": 55.6577,
-      "effectiveness_score": 30.5504
+      "pick_count": 246059,
+      "pick_rate": 8.0673,
+      "win_rate": 55.6171,
+      "effectiveness_score": 30.282
     },
     {
       "hero_id": 67,
       "hero_name": "Spectre",
       "primary_attribute": "Agility",
-      "pick_count": 254724,
-      "pick_rate": 8.1111,
-      "win_rate": 54.687,
-      "effectiveness_score": 25.3383
+      "pick_count": 247684,
+      "pick_rate": 8.1206,
+      "win_rate": 54.5873,
+      "effectiveness_score": 24.7434
     },
     {
       "hero_id": 42,
       "hero_name": "Wraith King",
       "primary_attribute": "Strength",
-      "pick_count": 397222,
-      "pick_rate": 12.6486,
-      "win_rate": 54.0509,
-      "effectiveness_score": 22.6811
+      "pick_count": 385715,
+      "pick_rate": 12.646,
+      "win_rate": 54.169,
+      "effectiveness_score": 23.2891
     },
     {
       "hero_id": 32,
       "hero_name": "Riki",
       "primary_attribute": "Agility",
-      "pick_count": 284693,
-      "pick_rate": 9.0654,
-      "win_rate": 54.1197,
-      "effectiveness_score": 22.4704
+      "pick_count": 277147,
+      "pick_rate": 9.0865,
+      "win_rate": 54.0385,
+      "effectiveness_score": 21.9804
     },
     {
-      "hero_id": 16,
-      "hero_name": "Sand King",
+      "hero_id": 102,
+      "hero_name": "Abaddon",
       "primary_attribute": "Universal",
-      "pick_count": 350501,
-      "pick_rate": 11.1608,
-      "win_rate": 53.1205,
-      "effectiveness_score": 17.3022
+      "pick_count": 352519,
+      "pick_rate": 11.5577,
+      "win_rate": 53.2337,
+      "effectiveness_score": 17.9379
     }
   ],
   "hidden_gems_top5": [
@@ -561,41 +561,41 @@
       "hero_id": 92,
       "hero_name": "Visage",
       "primary_attribute": "Universal",
-      "pick_count": 66059,
-      "pick_rate": 2.1035,
-      "win_rate": 56.5631
+      "pick_count": 64743,
+      "pick_rate": 2.1227,
+      "win_rate": 56.4231
     },
     {
       "hero_id": 82,
       "hero_name": "Meepo",
       "primary_attribute": "Universal",
-      "pick_count": 83100,
-      "pick_rate": 2.6461,
-      "win_rate": 56.3105
+      "pick_count": 81473,
+      "pick_rate": 2.6712,
+      "win_rate": 56.21
     },
     {
       "hero_id": 80,
       "hero_name": "Lone Druid",
       "primary_attribute": "Agility",
-      "pick_count": 41124,
-      "pick_rate": 1.3095,
-      "win_rate": 54.7758
+      "pick_count": 40197,
+      "pick_rate": 1.3179,
+      "win_rate": 55.3001
     },
     {
       "hero_id": 66,
       "hero_name": "Chen",
       "primary_attribute": "Intelligence",
-      "pick_count": 50593,
-      "pick_rate": 1.611,
-      "win_rate": 54.5728
+      "pick_count": 49433,
+      "pick_rate": 1.6207,
+      "win_rate": 54.4656
     },
     {
       "hero_id": 103,
       "hero_name": "Elder Titan",
       "primary_attribute": "Strength",
-      "pick_count": 60681,
-      "pick_rate": 1.9322,
-      "win_rate": 54.3449
+      "pick_count": 58696,
+      "pick_rate": 1.9244,
+      "win_rate": 54.3598
     }
   ],
   "popular_underperformers_top5": [
@@ -603,226 +603,226 @@
       "hero_id": 14,
       "hero_name": "Pudge",
       "primary_attribute": "Strength",
-      "pick_count": 803197,
-      "pick_rate": 25.5758,
-      "win_rate": 48.7786
+      "pick_count": 779850,
+      "pick_rate": 25.5681,
+      "win_rate": 48.6528
     },
     {
       "hero_id": 26,
       "hero_name": "Lion",
       "primary_attribute": "Intelligence",
-      "pick_count": 664699,
-      "pick_rate": 21.1657,
-      "win_rate": 48.0169
+      "pick_count": 637802,
+      "pick_rate": 20.9109,
+      "win_rate": 48.4131
     },
     {
       "hero_id": 35,
       "hero_name": "Sniper",
       "primary_attribute": "Agility",
-      "pick_count": 612625,
-      "pick_rate": 19.5075,
-      "win_rate": 49.5298
+      "pick_count": 593027,
+      "pick_rate": 19.4429,
+      "win_rate": 49.6925
     },
     {
       "hero_id": 21,
       "hero_name": "Windranger",
       "primary_attribute": "Universal",
-      "pick_count": 542871,
-      "pick_rate": 17.2864,
-      "win_rate": 49.6332
+      "pick_count": 531245,
+      "pick_rate": 17.4174,
+      "win_rate": 49.3827
     },
     {
       "hero_id": 86,
       "hero_name": "Rubick",
       "primary_attribute": "Intelligence",
-      "pick_count": 511185,
-      "pick_rate": 16.2774,
-      "win_rate": 47.932
+      "pick_count": 498758,
+      "pick_rate": 16.3522,
+      "win_rate": 47.7117
     }
   ],
   "most_stable_heroes_top5": [
     {
-      "hero_id": 67,
-      "hero_name": "Spectre",
-      "mean_daily_win_rate": 54.7188,
-      "std_daily_win_rate": 0.1762,
-      "min_daily_win_rate": 54.5477,
-      "max_daily_win_rate": 54.9827,
-      "total_6day_picks": 246811
-    },
-    {
       "hero_id": 2,
       "hero_name": "Axe",
-      "mean_daily_win_rate": 48.9828,
-      "std_daily_win_rate": 0.2165,
-      "min_daily_win_rate": 48.6629,
+      "mean_daily_win_rate": 49.0262,
+      "std_daily_win_rate": 0.1577,
+      "min_daily_win_rate": 48.8585,
       "max_daily_win_rate": 49.2082,
-      "total_6day_picks": 436322
+      "total_6day_picks": 422218
     },
     {
-      "hero_id": 44,
-      "hero_name": "Phantom Assassin",
-      "mean_daily_win_rate": 49.6952,
-      "std_daily_win_rate": 0.2294,
-      "min_daily_win_rate": 49.3937,
-      "max_daily_win_rate": 49.9503,
-      "total_6day_picks": 451167
+      "hero_id": 104,
+      "hero_name": "Legion Commander",
+      "mean_daily_win_rate": 51.252,
+      "std_daily_win_rate": 0.1824,
+      "min_daily_win_rate": 51.0291,
+      "max_daily_win_rate": 51.4328,
+      "total_6day_picks": 403205
     },
     {
-      "hero_id": 85,
-      "hero_name": "Undying",
-      "mean_daily_win_rate": 50.5639,
-      "std_daily_win_rate": 0.2388,
-      "min_daily_win_rate": 50.187,
-      "max_daily_win_rate": 50.8229,
-      "total_6day_picks": 262023
+      "hero_id": 12,
+      "hero_name": "Phantom Lancer",
+      "mean_daily_win_rate": 51.9977,
+      "std_daily_win_rate": 0.1939,
+      "min_daily_win_rate": 51.79,
+      "max_daily_win_rate": 52.2432,
+      "total_6day_picks": 267486
     },
     {
-      "hero_id": 57,
-      "hero_name": "Omniknight",
-      "mean_daily_win_rate": 55.681,
-      "std_daily_win_rate": 0.2512,
-      "min_daily_win_rate": 55.2994,
-      "max_daily_win_rate": 55.9176,
-      "total_6day_picks": 243039
+      "hero_id": 67,
+      "hero_name": "Spectre",
+      "mean_daily_win_rate": 54.6034,
+      "std_daily_win_rate": 0.1944,
+      "min_daily_win_rate": 54.2908,
+      "max_daily_win_rate": 54.8778,
+      "total_6day_picks": 240164
+    },
+    {
+      "hero_id": 16,
+      "hero_name": "Sand King",
+      "mean_daily_win_rate": 53.0119,
+      "std_daily_win_rate": 0.2113,
+      "min_daily_win_rate": 52.8071,
+      "max_daily_win_rate": 53.3831,
+      "total_6day_picks": 333676
     }
   ],
   "biggest_6day_movers_top5": [
     {
       "hero_id": 20,
       "hero_name": "Vengeful Spirit",
-      "wr_start": 41.9204,
-      "wr_end": 52.1289,
-      "wr_delta_6d": 10.2085
+      "wr_start": 44.3926,
+      "wr_end": 52.2804,
+      "wr_delta_6d": 7.8878
     },
     {
       "hero_id": 102,
       "hero_name": "Abaddon",
-      "wr_start": 45.6837,
-      "wr_end": 54.7172,
-      "wr_delta_6d": 9.0335
+      "wr_start": 48.3717,
+      "wr_end": 54.8181,
+      "wr_delta_6d": 6.4464
     },
     {
       "hero_id": 96,
       "hero_name": "Centaur Warrunner",
-      "wr_start": 42.92,
-      "wr_end": 50.4753,
-      "wr_delta_6d": 7.5553
+      "wr_start": 43.9233,
+      "wr_end": 48.8395,
+      "wr_delta_6d": 4.9162
+    },
+    {
+      "hero_id": 80,
+      "hero_name": "Lone Druid",
+      "wr_start": 52.6553,
+      "wr_end": 57.0839,
+      "wr_delta_6d": 4.4286
     },
     {
       "hero_id": 84,
       "hero_name": "Ogre Magi",
-      "wr_start": 45.1189,
-      "wr_end": 50.3667,
-      "wr_delta_6d": 5.2478
-    },
-    {
-      "hero_id": 81,
-      "hero_name": "Chaos Knight",
-      "wr_start": 47.48,
-      "wr_end": 52.1079,
-      "wr_delta_6d": 4.6279
+      "wr_start": 46.2075,
+      "wr_end": 50.0535,
+      "wr_delta_6d": 3.846
     }
   ],
   "by_primary_attribute": [
     {
       "primary_attribute": "Universal",
       "hero_count": 23,
-      "avg_win_rate": 50.7379,
-      "median_win_rate": 50.4669,
-      "avg_pick_rate": 6.6865,
-      "total_picks": 4829711
+      "avg_win_rate": 50.66,
+      "median_win_rate": 50.094,
+      "avg_pick_rate": 6.7125,
+      "total_picks": 4708975
     },
     {
       "primary_attribute": "Strength",
       "hero_count": 36,
-      "avg_win_rate": 50.2077,
-      "median_win_rate": 50.284,
-      "avg_pick_rate": 7.682,
-      "total_picks": 8685036
+      "avg_win_rate": 50.3188,
+      "median_win_rate": 50.2344,
+      "avg_pick_rate": 7.6689,
+      "total_picks": 8420644
     },
     {
       "primary_attribute": "Agility",
       "hero_count": 34,
-      "avg_win_rate": 50.0322,
-      "median_win_rate": 49.6404,
-      "avg_pick_rate": 7.9517,
-      "total_picks": 8490444
+      "avg_win_rate": 50.0499,
+      "median_win_rate": 49.8401,
+      "avg_pick_rate": 7.9342,
+      "total_picks": 8228001
     },
     {
       "primary_attribute": "Intelligence",
       "hero_count": 35,
-      "avg_win_rate": 50.0232,
-      "median_win_rate": 49.8981,
-      "avg_pick_rate": 8.5514,
-      "total_picks": 9399327
+      "avg_win_rate": 49.8815,
+      "median_win_rate": 49.6923,
+      "avg_pick_rate": 8.5649,
+      "total_picks": 9143262
     }
   ],
   "by_attack_type": [
     {
       "attack_type": "Melee",
       "hero_count": 62,
-      "avg_win_rate": 50.6286,
-      "avg_pick_rate": 7.8864,
-      "total_picks": 15355413
+      "avg_win_rate": 50.6586,
+      "avg_pick_rate": 7.8844,
+      "total_picks": 14909794
     },
     {
       "attack_type": "Ranged",
       "hero_count": 66,
-      "avg_win_rate": 49.8089,
-      "avg_pick_rate": 7.7431,
-      "total_picks": 16049105
+      "avg_win_rate": 49.7481,
+      "avg_pick_rate": 7.745,
+      "total_picks": 15591088
     }
   ],
   "by_primary_role": [
     {
       "primary_role": "Initiator",
       "hero_count": 12,
-      "avg_win_rate": 50.7042,
-      "avg_pick_rate": 6.6123,
-      "total_picks": 2491862
+      "avg_win_rate": 50.6514,
+      "avg_pick_rate": 6.6453,
+      "total_picks": 2432254
     },
     {
       "primary_role": "Support",
       "hero_count": 39,
-      "avg_win_rate": 50.6208,
-      "avg_pick_rate": 8.5127,
-      "total_picks": 10426118
+      "avg_win_rate": 50.6152,
+      "avg_pick_rate": 8.4867,
+      "total_picks": 10095241
     },
     {
       "primary_role": "Disabler",
       "hero_count": 3,
-      "avg_win_rate": 50.4824,
-      "avg_pick_rate": 11.9641,
-      "total_picks": 1127186
+      "avg_win_rate": 50.3544,
+      "avg_pick_rate": 12.0023,
+      "total_picks": 1098241
     },
     {
       "primary_role": "Carry",
       "hero_count": 66,
-      "avg_win_rate": 49.9989,
-      "avg_pick_rate": 7.7611,
-      "total_picks": 16086452
+      "avg_win_rate": 49.9816,
+      "avg_pick_rate": 7.7709,
+      "total_picks": 15643288
     },
     {
       "primary_role": "Durable",
       "hero_count": 2,
-      "avg_win_rate": 49.3671,
-      "avg_pick_rate": 2.9569,
-      "total_picks": 185720
-    },
-    {
-      "primary_role": "Escape",
-      "hero_count": 1,
-      "avg_win_rate": 49.027,
-      "avg_pick_rate": 4.9744,
-      "total_picks": 156218
+      "avg_win_rate": 49.7262,
+      "avg_pick_rate": 2.8976,
+      "total_picks": 176762
     },
     {
       "primary_role": "Nuker",
       "hero_count": 5,
-      "avg_win_rate": 48.9132,
-      "avg_pick_rate": 5.9289,
-      "total_picks": 930962
+      "avg_win_rate": 48.8561,
+      "avg_pick_rate": 5.9136,
+      "total_picks": 901848
+    },
+    {
+      "primary_role": "Escape",
+      "hero_count": 1,
+      "avg_win_rate": 48.817,
+      "avg_pick_rate": 5.0244,
+      "total_picks": 153248
     }
   ],
   "snapshot_history": [
@@ -1042,7 +1042,14 @@
       "hero_count": 128,
       "total_picks": 31404518,
       "avg_win_rate": 50.2059
+    },
+    {
+      "snapshot_date": "2027-01-01",
+      "patch_version": "7.42",
+      "hero_count": 128,
+      "total_picks": 30500882,
+      "avg_win_rate": 50.1891
     }
   ],
-  "meta_dynamics_limitation_note": "Data Warehouse telah mengumpulkan 31 titik tanggal snapshot mandiri beserta deret harian 7-hari bawaan API, memungkinkan pembandingan lintas-tanggal."
+  "meta_dynamics_limitation_note": "Data Warehouse telah mengumpulkan 32 titik tanggal snapshot mandiri beserta deret harian 7-hari bawaan API, memungkinkan pembandingan lintas-tanggal."
 }
